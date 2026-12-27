@@ -2,7 +2,7 @@
 
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
-import { Play } from 'lucide-react';
+import { Play, Sparkles } from 'lucide-react';
 import { PlatformBadge } from '@/components/PlatformBadge';
 import { RatingStar } from '@/components/RatingStar';
 import { SafeImage } from '@/components/SafeImage';
@@ -15,6 +15,8 @@ interface HeroSpotlightProps {
   savedIds: number[];
   onToggleSave: (movieId: number) => void;
   onSelectMovie: (movie: Movie) => void;
+  isNewYear?: boolean;
+  newYearTarget?: number;
 }
 
 const AUTO_ADVANCE_MS = 4500;
@@ -24,6 +26,8 @@ export function HeroSpotlight({
   savedIds,
   onToggleSave,
   onSelectMovie,
+  isNewYear = false,
+  newYearTarget = 2027,
 }: HeroSpotlightProps) {
   const slides = movies.slice(0, 10);
   const slideCount = slides.length;
@@ -125,6 +129,12 @@ export function HeroSpotlight({
 
               {/* Centered JioHotstar Content Stack (Bottom-Aligned) */}
               <div className="absolute inset-x-0 bottom-12 z-10 flex flex-col items-center px-4 text-center">
+                {isNewYear && (
+                  <span className="mb-2.5 inline-flex items-center gap-1.5 rounded-full border border-amber-300/35 bg-amber-300/15 px-3 py-0.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-amber-200 backdrop-blur-md">
+                    <Sparkles className="h-3 w-3 text-amber-300" />
+                    Happy New Year {newYearTarget}
+                  </span>
+                )}
                 {/* Frosted-Glass OTT Logo Badge */}
                 {primaryPlatform && (
                   <button

@@ -37,6 +37,8 @@ interface NavbarProps {
   activeNav: NavSection;
   onSelectNav: (nav: NavSection) => void;
   savedCount: number;
+  isNewYear?: boolean;
+  newYearTarget?: number;
   searchInputRef: React.RefObject<HTMLInputElement | null>;
 }
 
@@ -52,6 +54,8 @@ export function Navbar({
   activeNav,
   onSelectNav,
   savedCount,
+  isNewYear = false,
+  newYearTarget = 2027,
   searchInputRef,
 }: NavbarProps) {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -166,20 +170,27 @@ export function Navbar({
         >
           <div
             className={`flex items-center justify-between gap-2 rounded-full border px-2.5 py-1.5 backdrop-blur-2xl transition-all duration-300 ${
-              isScrolled
+              isNewYear
+                ? 'border-amber-300/25 bg-[#141416]/85 shadow-[0_12px_40px_rgba(245,158,11,0.14)]'
+                : isScrolled
                 ? 'border-white/20 bg-[#0B0B0D]/90 shadow-[0_14px_44px_rgba(0,0,0,0.85)]'
                 : 'border-white/15 bg-[#141416]/75 shadow-[0_10px_32px_rgba(0,0,0,0.55)]'
             }`}
           >
-            {/* 1. Left: App Name Only */}
+            {/* 1. Left: App Name Only (+ subtle New Year badge when active) */}
             <button
               type="button"
               onClick={() => onSelectNav('home')}
-              className="flex items-center shrink-0 rounded-full px-3 py-1 cursor-pointer hover:bg-white/10 transition"
+              className="flex items-center gap-1.5 shrink-0 rounded-full px-3 py-1 cursor-pointer hover:bg-white/10 transition"
             >
               <span className="text-sm font-bold tracking-tight text-white">
                 ottbytes
               </span>
+              {isNewYear && (
+                <span className="rounded-full border border-amber-300/35 bg-amber-300/15 px-1.5 py-0.5 text-[9px] font-bold tracking-wider text-amber-200">
+                  {newYearTarget}
+                </span>
+              )}
             </button>
 
             {/* 2. Center: Search Pill */}
@@ -396,7 +407,9 @@ export function Navbar({
       {/* Clean Icon-Only Floating Bottom Pill Bar */}
       <nav
         aria-label="Bottom pill navigation"
-        className="fixed bottom-[calc(0.875rem+env(safe-area-inset-bottom))] left-1/2 -translate-x-1/2 z-50 rounded-full bg-[#141416]/90 backdrop-blur-xl border border-white/10 shadow-2xl px-2 py-1.5"
+        className={`fixed bottom-[calc(0.875rem+env(safe-area-inset-bottom))] left-1/2 -translate-x-1/2 z-50 rounded-full bg-[#141416]/90 backdrop-blur-xl border shadow-2xl px-2 py-1.5 ${
+          isNewYear ? 'border-amber-300/25' : 'border-white/10'
+        }`}
       >
         <div className="flex items-center gap-1">
           {dockItems.map((item) => {
@@ -412,7 +425,9 @@ export function Navbar({
                 onClick={() => onSelectNav(item.key)}
                 className={`relative flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full px-3.5 transition-all active:scale-95 cursor-pointer ${
                   isActive
-                    ? 'text-white'
+                    ? isNewYear
+                      ? 'text-amber-200'
+                      : 'text-white'
                     : 'text-[#9CA3AF] hover:text-zinc-200'
                 }`}
               >
@@ -420,7 +435,11 @@ export function Navbar({
                   <motion.span
                     layoutId="bottom-pill-active"
                     transition={BOTTOM_PILL_SPRING}
-                    className="absolute inset-0 rounded-full bg-white/15 border border-white/20 shadow-[0_2px_14px_rgba(255,255,255,0.12)]"
+                    className={`absolute inset-0 rounded-full border ${
+                      isNewYear
+                        ? 'bg-amber-300/15 border-amber-300/35 shadow-[0_2px_14px_rgba(251,191,36,0.2)]'
+                        : 'bg-white/15 border-white/20 shadow-[0_2px_14px_rgba(255,255,255,0.12)]'
+                    }`}
                   />
                 )}
                 <motion.span

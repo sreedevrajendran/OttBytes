@@ -8,7 +8,9 @@ import { MovieCard } from '@/components/MovieCard';
 import { MovieDetailModal } from '@/components/MovieDetailModal';
 import { MovieRow } from '@/components/MovieRow';
 import { Navbar, type NavSection, type ReleaseTab } from '@/components/Navbar';
+import { NewYearBackdrop } from '@/components/NewYearBackdrop';
 import { PlatformBadge } from '@/components/PlatformBadge';
+import { getNewYearTargetYear, isNewYearWindow } from '@/lib/festiveTheme';
 import { SPRING_CONFIG } from '@/lib/motion';
 import { OTT_PLATFORM_LIST, OTT_PLATFORMS } from '@/lib/ottRedirect';
 import {
@@ -107,12 +109,19 @@ export function OttDiscoveryApp() {
     createEmptyTasteProfile()
   );
   const [suggestionTick, setSuggestionTick] = useState(0);
+  const [isNewYear, setIsNewYear] = useState(false);
+  const [newYearTarget, setNewYearTarget] = useState(2027);
 
   const searchInputRef = useRef<HTMLInputElement>(null);
   const swipeStartRef = useRef<{ x: number; y: number; inScroller: boolean } | null>(null);
   const navHistoryRef = useRef<NavSection[]>(['home']);
 
   useEffect(() => {
+    const now = new Date();
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setIsNewYear(isNewYearWindow(now));
+    setNewYearTarget(getNewYearTargetYear(now));
+
     try {
       const raw = window.localStorage.getItem(WATCHLIST_KEY);
       if (raw) {
@@ -442,6 +451,26 @@ export function OttDiscoveryApp() {
     [movies]
   );
 
+  const newYearPicks = useMemo(() => {
+    const celebratoryGenres = new Set([
+      'Comedy',
+      'Adventure',
+      'Action',
+      'Sci-Fi',
+      'Music',
+      'Family',
+      'Sports',
+    ]);
+    return movies
+      .filter(
+        (m) =>
+          !m.isUpcoming &&
+          m.genres.some((g) => celebratoryGenres.has(g))
+      )
+      .sort((a, b) => b.rating - a.rating || b.releaseYear - a.releaseYear)
+      .slice(0, 10);
+  }, [movies]);
+
   const isFiltered =
     selectedLanguage !== 'all' ||
     selectedPlatform !== 'all' ||
@@ -481,6 +510,8 @@ export function OttDiscoveryApp() {
         }}
         className="relative min-h-screen bg-[#0B0B0D] text-zinc-50 pb-28"
       >
+        {isNewYear && <NewYearBackdrop />}
+
         {/* Subtle Top Ambient Backdrop Glow */}
         {activeHeroMovie && (
           <div
@@ -501,6 +532,8 @@ export function OttDiscoveryApp() {
           activeNav={activeNav}
           onSelectNav={handleSelectNav}
           savedCount={savedIds.length}
+          isNewYear={isNewYear}
+          newYearTarget={newYearTarget}
           searchInputRef={searchInputRef}
         />
 
@@ -513,6 +546,8 @@ export function OttDiscoveryApp() {
               movies={featuredMovies}
               savedIds={savedIds}
               onToggleSave={toggleSaveMovie}
+              isNewYear={isNewYear}
+              newYearTarget={newYearTarget}
               onSelectMovie={(movie) => openMovieModal(movie, 'hero')}
             />
           )}
@@ -741,6 +776,15 @@ export function OttDiscoveryApp() {
             </section>
           ) : (
             <div className="space-y-2">
+              {isNewYear && newYearPicks.length > 0 && (
+                <MovieRow
+                  rowId="row-new-year"
+                  title={`New Year ${newYearTarget} Picks For You`}
+                  subtitle={`Celebratory blockbusters & crowd-pleasing hits to ring in ${newYearTarget}`}
+                  movies={newYearPicks}
+                  onSelectMovie={(m) => openMovieModal(m, 'row-new-year')}
+                />
+              )}
               <MovieRow
                 rowId="row-suggested"
                 title="Suggested For You"
@@ -779,6 +823,7 @@ export function OttDiscoveryApp() {
           movie={selected?.movie ?? null}
           layoutPrefix={selected?.layoutPrefix ?? 'grid'}
           isSaved={selected ? savedIds.includes(selected.movie.id) : false}
+          isNewYear={isNewYear}
           onToggleSave={toggleSaveMovie}
           onClose={closeMovieModal}
         />

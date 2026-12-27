@@ -15,6 +15,7 @@ interface MovieDetailModalProps {
   movie: Movie | null;
   layoutPrefix?: string;
   isSaved: boolean;
+  isNewYear?: boolean;
   onToggleSave: (movieId: number) => void;
   onClose: () => void;
 }
@@ -49,6 +50,7 @@ function formatRuntime(minutes: number | null): string | null {
 export function MovieDetailModal({
   movie,
   isSaved,
+  isNewYear = false,
   onToggleSave,
   onClose,
 }: MovieDetailModalProps) {
@@ -122,7 +124,9 @@ export function MovieDetailModal({
                 onClose();
               }
             }}
-            className="relative z-10 flex max-h-[92vh] w-full max-w-4xl flex-col overflow-hidden rounded-t-3xl sm:rounded-3xl border border-white/15 bg-zinc-950/95 shadow-[0_32px_100px_rgba(0,0,0,0.85)]"
+            className={`relative z-10 flex max-h-[92vh] w-full max-w-4xl flex-col overflow-hidden rounded-t-3xl sm:rounded-3xl border bg-zinc-950/95 shadow-[0_32px_100px_rgba(0,0,0,0.85)] ${
+              isNewYear ? 'border-amber-300/25' : 'border-white/15'
+            }`}
           >
             {/* Close Button */}
             <button
