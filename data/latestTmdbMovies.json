@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-29T23:10:35.429Z",
+  "syncedAt": "2026-12-30T05:11:08.584Z",
   "region": "IN",
-  "count": 242,
+  "count": 244,
   "movies": [
     {
       "id": 1704200,
@@ -16,8 +16,8 @@
       ],
       "language": "ml",
       "languageLabel": "Malayalam",
-      "rating": 7.6,
-      "voteCount": 9,
+      "rating": 7.3,
+      "voteCount": 10,
       "overview": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
@@ -6172,8 +6172,8 @@
       ],
       "language": "te",
       "languageLabel": "Telugu",
-      "rating": 7,
-      "voteCount": 5,
+      "rating": 6.7,
+      "voteCount": 6,
       "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/dMfP4SWW2PlSqE3MOI51o4e3Via.jpg",
@@ -7088,7 +7088,7 @@
       ],
       "language": "te",
       "languageLabel": "Telugu",
-      "rating": 5.3,
+      "rating": 5.2,
       "voteCount": 8,
       "overview": "A tight-knit family faces an unexpected crisis that threatens their bond, forcing them to re-evaluate their values and fight to stay united.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
@@ -10864,7 +10864,7 @@
           "id": 1020621,
           "name": "Dev",
           "character": "Devaditya \"Dev\"",
-          "profilePath": "https://image.tmdb.org/t/p/w185/5mBOEEyenbcHgxwAV0NCGNRHaxY.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/aH3jfUuULUGvWEXijgPommxJF80.jpg"
         },
         {
           "id": 1963991,
@@ -11305,7 +11305,7 @@
           "id": 1020621,
           "name": "Dev",
           "character": "Iqlakh Alam, nightshift janitor",
-          "profilePath": "https://image.tmdb.org/t/p/w185/5mBOEEyenbcHgxwAV0NCGNRHaxY.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/aH3jfUuULUGvWEXijgPommxJF80.jpg"
         },
         {
           "id": 1144344,
@@ -11798,7 +11798,7 @@
           "id": 1020621,
           "name": "Dev",
           "character": "Joy Chakraborty",
-          "profilePath": "https://image.tmdb.org/t/p/w185/5mBOEEyenbcHgxwAV0NCGNRHaxY.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/aH3jfUuULUGvWEXijgPommxJF80.jpg"
         },
         {
           "id": 85450,
@@ -12077,7 +12077,7 @@
           "id": 1020621,
           "name": "Dev",
           "character": "Kuntal",
-          "profilePath": "https://image.tmdb.org/t/p/w185/aZWWWveFalg7mUpg3bu1gD5qBOf.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/aH3jfUuULUGvWEXijgPommxJF80.jpg"
         },
         {
           "id": 2073120,
@@ -14235,7 +14235,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.3,
-      "voteCount": 487,
+      "voteCount": 500,
       "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
@@ -14253,7 +14253,7 @@
           "id": 1133349,
           "name": "Elizabeth Debicki",
           "character": "Karen Crosby",
-          "profilePath": "https://image.tmdb.org/t/p/w185/rQfaJSFkOWDrANc1G6liK9O4wy3.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/uszKiJ85lXmbNpUZ4n8dQg9OtPn.jpg"
         },
         {
           "id": 1894,
@@ -14326,7 +14326,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.5,
-      "voteCount": 13545,
+      "voteCount": 13549,
       "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
@@ -14405,98 +14405,6 @@
       "trailerUrl": "https://www.youtube.com/watch?v=KsKosCOH7iY"
     },
     {
-      "id": 940009,
-      "title": "Ray Gunn",
-      "originalTitle": "Ray Gunn",
-      "releaseYear": 2026,
-      "runtimeMinutes": 120,
-      "genres": [
-        "Animation",
-        "Science Fiction",
-        "Crime"
-      ],
-      "language": "en",
-      "languageLabel": "English",
-      "rating": 7.9,
-      "voteCount": 521,
-      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
-      "ambientColor": "#f97316",
-      "isUpcoming": false,
-      "ottReleaseNote": "New on Netflix",
-      "cast": [
-        {
-          "id": 6807,
-          "name": "Sam Rockwell",
-          "character": "Ray Gunn (voice)",
-          "profilePath": "https://image.tmdb.org/t/p/w185/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg"
-        },
-        {
-          "id": 1245,
-          "name": "Scarlett Johansson",
-          "character": "Venus Nova (voice)",
-          "profilePath": "https://image.tmdb.org/t/p/w185/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
-        },
-        {
-          "id": 2887,
-          "name": "Tom Waits",
-          "character": "Eye-Ra Kadok (voice)",
-          "profilePath": "https://image.tmdb.org/t/p/w185/uxDkURjzHnaglIH2YRWUMJjoDx.jpg"
-        },
-        {
-          "id": 21127,
-          "name": "Bobby Cannavale",
-          "character": "Arnold Dom (voice)",
-          "profilePath": "https://image.tmdb.org/t/p/w185/wlp20ggyNI7x0xGUtTjC2Xl2XmD.jpg"
-        },
-        {
-          "id": 21088,
-          "name": "Alan Tudyk",
-          "character": "Barry Vogel (voice)",
-          "profilePath": "https://image.tmdb.org/t/p/w185/jUuUbPuMGonFT5E2pcs4alfqaCN.jpg"
-        },
-        {
-          "id": 1488236,
-          "name": "Matt Berry",
-          "character": "Francis Xavier (voice)",
-          "profilePath": "https://image.tmdb.org/t/p/w185/pTe0ty9oATUfGm5etAPZbVrx4q6.jpg"
-        },
-        {
-          "id": 17647,
-          "name": "Michelle Rodriguez",
-          "character": "Roz Dexler (voice)",
-          "profilePath": "https://image.tmdb.org/t/p/w185/wVcbrae4eRqGMFZz8Eh52Dl1biP.jpg"
-        },
-        {
-          "id": 87070,
-          "name": "Michael Chernus",
-          "character": "Sam Stelfreeze (voice)",
-          "profilePath": "https://image.tmdb.org/t/p/w185/tqtVxv36oQf4LlHpR3nlfUCm6M4.jpg"
-        },
-        {
-          "id": 6541324,
-          "name": "Buck Chavez",
-          "character": "Floyd Merkerson (voice)",
-          "profilePath": null
-        },
-        {
-          "id": 7087,
-          "name": "Brad Bird",
-          "character": "Gunsel / Musker (voice)",
-          "profilePath": "https://image.tmdb.org/t/p/w185/uk7cGqV5MYnbXmR6KDpN8iJ3O1x.jpg"
-        }
-      ],
-      "platforms": [
-        {
-          "key": "netflix",
-          "name": "Netflix",
-          "deepLinkUrl": "https://www.netflix.com/search?q=Ray%20Gunn"
-        }
-      ],
-      "trailerUrl": "https://www.youtube.com/watch?v=oAmCTknTA6I"
-    },
-    {
       "id": 693134,
       "title": "Dune: Part Two",
       "originalTitle": "Dune: Part Two",
@@ -14509,7 +14417,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.1,
-      "voteCount": 9546,
+      "voteCount": 9549,
       "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
@@ -14600,7 +14508,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.9,
-      "voteCount": 30951,
+      "voteCount": 30957,
       "overview": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
@@ -14679,6 +14587,98 @@
       "trailerUrl": "https://www.youtube.com/watch?v=l91Km49W9qI"
     },
     {
+      "id": 940009,
+      "title": "Ray Gunn",
+      "originalTitle": "Ray Gunn",
+      "releaseYear": 2026,
+      "runtimeMinutes": 120,
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Crime"
+      ],
+      "language": "en",
+      "languageLabel": "English",
+      "rating": 7.9,
+      "voteCount": 528,
+      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
+      "ambientColor": "#f97316",
+      "isUpcoming": false,
+      "ottReleaseNote": "New on Netflix",
+      "cast": [
+        {
+          "id": 6807,
+          "name": "Sam Rockwell",
+          "character": "Ray Gunn (voice)",
+          "profilePath": "https://image.tmdb.org/t/p/w185/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg"
+        },
+        {
+          "id": 1245,
+          "name": "Scarlett Johansson",
+          "character": "Venus Nova (voice)",
+          "profilePath": "https://image.tmdb.org/t/p/w185/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
+        },
+        {
+          "id": 2887,
+          "name": "Tom Waits",
+          "character": "Eye-Ra Kadok (voice)",
+          "profilePath": "https://image.tmdb.org/t/p/w185/uxDkURjzHnaglIH2YRWUMJjoDx.jpg"
+        },
+        {
+          "id": 21127,
+          "name": "Bobby Cannavale",
+          "character": "Arnold Dom (voice)",
+          "profilePath": "https://image.tmdb.org/t/p/w185/wlp20ggyNI7x0xGUtTjC2Xl2XmD.jpg"
+        },
+        {
+          "id": 21088,
+          "name": "Alan Tudyk",
+          "character": "Barry Vogel (voice)",
+          "profilePath": "https://image.tmdb.org/t/p/w185/jUuUbPuMGonFT5E2pcs4alfqaCN.jpg"
+        },
+        {
+          "id": 1488236,
+          "name": "Matt Berry",
+          "character": "Francis Xavier (voice)",
+          "profilePath": "https://image.tmdb.org/t/p/w185/pTe0ty9oATUfGm5etAPZbVrx4q6.jpg"
+        },
+        {
+          "id": 17647,
+          "name": "Michelle Rodriguez",
+          "character": "Roz Dexler (voice)",
+          "profilePath": "https://image.tmdb.org/t/p/w185/wVcbrae4eRqGMFZz8Eh52Dl1biP.jpg"
+        },
+        {
+          "id": 87070,
+          "name": "Michael Chernus",
+          "character": "Sam Stelfreeze (voice)",
+          "profilePath": "https://image.tmdb.org/t/p/w185/tqtVxv36oQf4LlHpR3nlfUCm6M4.jpg"
+        },
+        {
+          "id": 6541324,
+          "name": "Buck Chavez",
+          "character": "Floyd Merkerson (voice)",
+          "profilePath": null
+        },
+        {
+          "id": 7087,
+          "name": "Brad Bird",
+          "character": "Gunsel / Musker (voice)",
+          "profilePath": "https://image.tmdb.org/t/p/w185/uk7cGqV5MYnbXmR6KDpN8iJ3O1x.jpg"
+        }
+      ],
+      "platforms": [
+        {
+          "key": "netflix",
+          "name": "Netflix",
+          "deepLinkUrl": "https://www.netflix.com/search?q=Ray%20Gunn"
+        }
+      ],
+      "trailerUrl": "https://www.youtube.com/watch?v=oAmCTknTA6I"
+    },
+    {
       "id": 438631,
       "title": "Dune",
       "originalTitle": "Dune",
@@ -14691,7 +14691,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.8,
-      "voteCount": 16531,
+      "voteCount": 16537,
       "overview": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
@@ -14879,7 +14879,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.6,
-      "voteCount": 9521,
+      "voteCount": 9526,
       "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
@@ -14971,7 +14971,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.2,
-      "voteCount": 33815,
+      "voteCount": 33820,
       "overview": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
@@ -15063,7 +15063,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.5,
-      "voteCount": 42469,
+      "voteCount": 42475,
       "overview": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
@@ -15165,7 +15165,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.4,
-      "voteCount": 41198,
+      "voteCount": 41200,
       "overview": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: \"inception\", the implantation of another person's idea into a target's subconscious.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
@@ -15266,7 +15266,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.1,
-      "voteCount": 7185,
+      "voteCount": 7189,
       "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
@@ -15358,7 +15358,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8,
-      "voteCount": 13287,
+      "voteCount": 13288,
       "overview": "The story of J. Robert Oppenheimer's role in the development of the atomic bomb during World War II.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
@@ -15450,7 +15450,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 6.8,
-      "voteCount": 11337,
+      "voteCount": 11341,
       "overview": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
@@ -15541,7 +15541,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 5.2,
-      "voteCount": 12,
+      "voteCount": 13,
       "overview": "Christina Walker, a successful shop owner who has devoted her energy to her career at the expense of her dating life, goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
@@ -15811,7 +15811,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.7,
-      "voteCount": 105,
+      "voteCount": 106,
       "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
@@ -16606,8 +16606,8 @@
       ],
       "language": "en",
       "languageLabel": "English",
-      "rating": 6.1,
-      "voteCount": 193,
+      "rating": 6,
+      "voteCount": 202,
       "overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/txWXkDytyuwrfdqtODuTqziTOrC.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
@@ -16791,9 +16791,9 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 6.5,
-      "voteCount": 1620,
+      "voteCount": 1646,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
       "ambientColor": "#f97316",
       "isUpcoming": true,
@@ -16878,7 +16878,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.4,
-      "voteCount": 982,
+      "voteCount": 1010,
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
@@ -16965,7 +16965,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.6,
-      "voteCount": 899,
+      "voteCount": 929,
       "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
@@ -17014,7 +17014,7 @@
           "id": 18050,
           "name": "Elle Fanning",
           "character": "Effie Trinket",
-          "profilePath": "https://image.tmdb.org/t/p/w185/e8CUyxQSE99y5IOfzSLtHC0B0Ch.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/hGL46Q5bkVkQbKAT0SrXcV6ZvRg.jpg"
         },
         {
           "id": 18793,
@@ -17137,10 +17137,10 @@
       ],
       "language": "ta",
       "languageLabel": "Tamil",
-      "rating": 10,
-      "voteCount": 7,
+      "rating": 9.8,
+      "voteCount": 9,
       "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/wynDbbqrioIlKAPUdx3Is76n7Sv.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/nk8aBmkVxE4ALlmM7uvh7GjNMAb.jpg",
       "ambientColor": "#ef4444",
       "isUpcoming": true,
@@ -17223,7 +17223,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.2,
-      "voteCount": 685,
+      "voteCount": 688,
       "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
@@ -17309,7 +17309,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.7,
-      "voteCount": 168,
+      "voteCount": 176,
       "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
@@ -17395,7 +17395,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 6.9,
-      "voteCount": 204,
+      "voteCount": 213,
       "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
@@ -17482,7 +17482,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.1,
-      "voteCount": 223,
+      "voteCount": 224,
       "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
@@ -17896,266 +17896,6 @@
       "trailerUrl": null
     },
     {
-      "id": 1654912,
-      "title": "Mayan - Chapter 1",
-      "originalTitle": "മായൻ  - Chapter 1",
-      "releaseYear": 2026,
-      "runtimeMinutes": 138,
-      "genres": [
-        "Mystery",
-        "Thriller",
-        "Fantasy"
-      ],
-      "language": "ml",
-      "languageLabel": "Malayalam",
-      "rating": 6.7,
-      "voteCount": 3,
-      "overview": "Jeson, a struggling police officer investigates a mysterious case and must confront reverse worshippers who travel through society's dark paths.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/fuJCtKp5eoNNJR00mzrxKXVAOFZ.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/osNn5MDd1UjBuxYuaLNITPiurIK.jpg",
-      "ambientColor": "#10b981",
-      "isUpcoming": true,
-      "expectedOttDate": "In Theatres • OTT Soon",
-      "ottReleaseNote": "In Theatres • OTT Soon",
-      "cast": [
-        {
-          "id": 591070,
-          "name": "Jayasurya",
-          "character": "Jeson Varghese",
-          "profilePath": "https://image.tmdb.org/t/p/w185/m3M0skefVc1wMJBKW5CMjKt4orJ.jpg"
-        },
-        {
-          "id": 1202998,
-          "name": "Nyla Usha",
-          "character": "Simi / Shosha",
-          "profilePath": "https://image.tmdb.org/t/p/w185/8k5OhuVdhp8kTXSxCQ9KZDtHSCn.jpg"
-        },
-        {
-          "id": 580890,
-          "name": "Vijay Babu",
-          "character": "Sanju / Thommankunj",
-          "profilePath": "https://image.tmdb.org/t/p/w185/8ThAZXd4Sjfopth5QhDpuJg7Z3q.jpg"
-        },
-        {
-          "id": 3557114,
-          "name": "Gibin Gopinath",
-          "character": "Ramesh",
-          "profilePath": "https://image.tmdb.org/t/p/w185/je8EsU7Y41kserdqGKKS4daDN8C.jpg"
-        },
-        {
-          "id": 5259076,
-          "name": "Aiswarya Raj",
-          "character": "Priya Rajendran",
-          "profilePath": "https://image.tmdb.org/t/p/w185/6Rbr0AIKPkbd03mltSqT64xfSvS.jpg"
-        },
-        {
-          "id": 3499652,
-          "name": "Arsha Baiju",
-          "character": "Teena",
-          "profilePath": "https://image.tmdb.org/t/p/w185/aWAg939Hs1dDxDxSaq67gnqhvE6.jpg"
-        },
-        {
-          "id": 2007264,
-          "name": "Vishnu Agasthya",
-          "character": "Outha Paappan",
-          "profilePath": "https://image.tmdb.org/t/p/w185/ixiM5uFuc6CGud3j43oIgbvKiZB.jpg"
-        },
-        {
-          "id": 2107596,
-          "name": "James Eliya",
-          "character": "Father of Teena",
-          "profilePath": "https://image.tmdb.org/t/p/w185/gs7FxTeGhu1AK3NkKwsqHniu0rF.jpg"
-        },
-        {
-          "id": 4088655,
-          "name": "K.P.A.C Leela",
-          "character": "Cast",
-          "profilePath": null
-        },
-        {
-          "id": 3097324,
-          "name": "Jordi Poonjar",
-          "character": "Cyriac Ahamed",
-          "profilePath": "https://image.tmdb.org/t/p/w185/jNPlmLiYcdqrb1U6xY4Q7VxlecC.jpg"
-        }
-      ],
-      "platforms": [],
-      "trailerUrl": null
-    },
-    {
-      "id": 1209723,
-      "title": "Yeh Prem Mol Liya",
-      "originalTitle": "ये प्रेम मोल लिया",
-      "releaseYear": 2026,
-      "runtimeMinutes": 173,
-      "genres": [
-        "Romance",
-        "Family",
-        "Drama"
-      ],
-      "language": "hi",
-      "languageLabel": "Hindi",
-      "rating": 6.2,
-      "voteCount": 4,
-      "overview": "A heartfelt romantic family drama about two best friends whose close bond slowly turns into love. But one lie creates misunderstandings and conflicts, putting their relationship and family bonds to the test. The story explores love, sacrifice, understanding and the importance of family.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/f2XKJttm518cZMeUmOlC3cCZf0E.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/kd4EaL8CuXNFDUcSVBEhWmOP6tr.jpg",
-      "ambientColor": "#e11d48",
-      "isUpcoming": true,
-      "expectedOttDate": "In Theatres • OTT Soon",
-      "ottReleaseNote": "In Theatres • OTT Soon",
-      "cast": [
-        {
-          "id": 1033157,
-          "name": "Ayushmann Khurrana",
-          "character": "Prem",
-          "profilePath": "https://image.tmdb.org/t/p/w185/qbdclvnDkJxPX7OQqmMY7w9ekBP.jpg"
-        },
-        {
-          "id": 2518564,
-          "name": "Sharvari",
-          "character": "Purva",
-          "profilePath": "https://image.tmdb.org/t/p/w185/zAkx24qd7eH1Ck3ouBnPOysAOaJ.jpg"
-        },
-        {
-          "id": 6217,
-          "name": "Anupam Kher",
-          "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/kgU5Ap1Kf9RnicB5DMcXEZqed2f.jpg"
-        },
-        {
-          "id": 1197127,
-          "name": "Geeta Agrawal Sharma",
-          "character": "Mrs. Mishra",
-          "profilePath": "https://image.tmdb.org/t/p/w185/5Jrwb9zWG2Hjmf8PQLuDmCKnMHG.jpg"
-        },
-        {
-          "id": 86892,
-          "name": "Supriya Pathak",
-          "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/cDvNa9XL425kBiyT4xqRGM8kK4H.jpg"
-        },
-        {
-          "id": 1276863,
-          "name": "Seema Pahwa",
-          "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/jtm1q6oLBzd7C9KIrXlOOcUyzRf.jpg"
-        },
-        {
-          "id": 150452,
-          "name": "Saumya Tandon",
-          "character": "Jia",
-          "profilePath": "https://image.tmdb.org/t/p/w185/eZG7L6xX7kEY8wMhjs07H0ULKnx.jpg"
-        },
-        {
-          "id": 229276,
-          "name": "Shaad Randhawa",
-          "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/eFUtx2lbDmu6RUaezRsub9O7yGv.jpg"
-        },
-        {
-          "id": 1363304,
-          "name": "Swanand Kirkire",
-          "character": "Ved Mishra",
-          "profilePath": "https://image.tmdb.org/t/p/w185/uigsx0yTtSUTfsXffiqhPY1Y7ke.jpg"
-        },
-        {
-          "id": 4209008,
-          "name": "Krrish Rao",
-          "character": "Cast",
-          "profilePath": null
-        }
-      ],
-      "platforms": [],
-      "trailerUrl": "https://www.youtube.com/watch?v=yTSDTmdLb0k"
-    },
-    {
-      "id": 1306500,
-      "title": "Moon Walk",
-      "originalTitle": "மூன் வாக்",
-      "releaseYear": 2026,
-      "runtimeMinutes": 0,
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "language": "ta",
-      "languageLabel": "Tamil",
-      "rating": 0,
-      "voteCount": 0,
-      "overview": "No synopsis available.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/r6tHsCtTnLJ7aK6B8yl25jY49Jq.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/7htVHBuIFkxzQXfXJjp5JM0BKza.jpg",
-      "ambientColor": "#ef4444",
-      "isUpcoming": true,
-      "expectedOttDate": "In Theatres • OTT Soon",
-      "ottReleaseNote": "In Theatres • OTT Soon",
-      "cast": [
-        {
-          "id": 89154,
-          "name": "Prabhu Deva",
-          "character": "Babooty",
-          "profilePath": "https://image.tmdb.org/t/p/w185/lfVxoyweEPkIu6zFa44ajPuSJA1.jpg"
-        },
-        {
-          "id": 1540764,
-          "name": "Yogi Babu",
-          "character": "Doctor Muthuvel Pandian/Nolan Kumar/95 Ram/Beedalal/Shreyas Iyer/Dhodanna/Bavaji/Bureau Babu/Pappu/Dubai Mathew/Kamalam",
-          "profilePath": "https://image.tmdb.org/t/p/w185/4UMOPd8NqGfKp19VQHsnIzlSRUl.jpg"
-        },
-        {
-          "id": 5288,
-          "name": "A.R. Rahman",
-          "character": "A.R. Rahman",
-          "profilePath": "https://image.tmdb.org/t/p/w185/3po8IwdtONY72BuXr7ZhZZ0ugxQ.jpg"
-        },
-        {
-          "id": 1130154,
-          "name": "Aju Varghese",
-          "character": "Lord Djokovic",
-          "profilePath": "https://image.tmdb.org/t/p/w185/1kP34TpAdUt174VZWCaxHua2sy1.jpg"
-        },
-        {
-          "id": 1440952,
-          "name": "Arjun Ashokan",
-          "character": "Luna",
-          "profilePath": "https://image.tmdb.org/t/p/w185/3uynYipF0acOdIz1cthnfabOs1r.jpg"
-        },
-        {
-          "id": 5904434,
-          "name": "Sathish Kumar",
-          "character": "Jasmine",
-          "profilePath": null
-        },
-        {
-          "id": 3919865,
-          "name": "Nishma Chengappa",
-          "character": "Nagma",
-          "profilePath": "https://image.tmdb.org/t/p/w185/tAoGB8HnY9EZCCZy1ZQhhLKRmbw.jpg"
-        },
-        {
-          "id": 5898982,
-          "name": "Sushmitha Nayak",
-          "character": "Silk",
-          "profilePath": null
-        },
-        {
-          "id": 1064131,
-          "name": "Rajendran",
-          "character": "Mallikarjun",
-          "profilePath": "https://image.tmdb.org/t/p/w185/jgIYDgHQVg1ZPbpK1P2r51W3G7M.jpg"
-        },
-        {
-          "id": 1306596,
-          "name": "Swaminathan",
-          "character": "Periya Pannai",
-          "profilePath": "https://image.tmdb.org/t/p/w185/A6kmhGfvJN99cnnYfcqCBwQ1TSu.jpg"
-        }
-      ],
-      "platforms": [],
-      "trailerUrl": null
-    },
-    {
       "id": 1213227,
       "title": "Train",
       "originalTitle": "ட்ரெயின்",
@@ -18415,97 +18155,6 @@
       "trailerUrl": null
     },
     {
-      "id": 1540824,
-      "title": "Sathyavan Savithiri",
-      "originalTitle": "சத்தியவான் சாவித்திரி",
-      "releaseYear": 2026,
-      "runtimeMinutes": 136,
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "language": "ta",
-      "languageLabel": "Tamil",
-      "rating": 8,
-      "voteCount": 1,
-      "overview": "A young lawyer fights to clear her husband's murder conviction — only to face her undefeated mentor in a high-stakes courtroom showdown.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/yOTduYXZmLaeUJbXNAaovnuMtyM.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/4bNoP82L9EX7aM78tJYj9T6PPoC.jpg",
-      "ambientColor": "#ef4444",
-      "isUpcoming": false,
-      "ottReleaseNote": "New on ZEE5",
-      "cast": [
-        {
-          "id": 1295762,
-          "name": "Keerthy Suresh",
-          "character": "Savithiri",
-          "profilePath": "https://image.tmdb.org/t/p/w185/fTdgSinsAitdujBBEUEA72GY0pv.jpg"
-        },
-        {
-          "id": 560039,
-          "name": "Mysskin",
-          "character": "Markandeyan",
-          "profilePath": "https://image.tmdb.org/t/p/w185/2g65eG5FBh9oOMAhxpfk5T6um6A.jpg"
-        },
-        {
-          "id": 6378829,
-          "name": "Charukesh",
-          "character": "Deepak",
-          "profilePath": "https://image.tmdb.org/t/p/w185/4B0LqWCqcPJqwFadBsIPIIA0MEi.jpg"
-        },
-        {
-          "id": 1006024,
-          "name": "Balasaravanan",
-          "character": "Kamala Kannan 'KK'",
-          "profilePath": "https://image.tmdb.org/t/p/w185/1Hyg5Src1SQnVw9E3g0QHMUydVx.jpg"
-        },
-        {
-          "id": 1744061,
-          "name": "Shilpa Manjunath",
-          "character": "Veronica",
-          "profilePath": "https://image.tmdb.org/t/p/w185/yn5FcHDVqi85o1L20fkKEm60eLi.jpg"
-        },
-        {
-          "id": 581075,
-          "name": "Sundarrajan",
-          "character": "Savithiri's Grandfather",
-          "profilePath": "https://image.tmdb.org/t/p/w185/huopz8ux5zc04ND5FxE0Ph6rHB0.jpg"
-        },
-        {
-          "id": 2036689,
-          "name": "Thangapandiyan",
-          "character": "Thangadurai",
-          "profilePath": "https://image.tmdb.org/t/p/w185/5mns25s87Ld0rFxhgxyaJ6GitBr.jpg"
-        },
-        {
-          "id": 5671716,
-          "name": "Uma Ramachandran",
-          "character": "Doctor",
-          "profilePath": null
-        },
-        {
-          "id": 2817008,
-          "name": "Sharath Ravi",
-          "character": "Mechanic Sandeep",
-          "profilePath": "https://image.tmdb.org/t/p/w185/5hgdkBe06e6xRRTPvQEPcoanC2u.jpg"
-        },
-        {
-          "id": 1328272,
-          "name": "Madhusudhan Rao",
-          "character": "Savithiri's Father",
-          "profilePath": "https://image.tmdb.org/t/p/w185/e6BpJSqq9KBnsY6p95nrrXRsI0V.jpg"
-        }
-      ],
-      "platforms": [
-        {
-          "key": "zee5",
-          "name": "ZEE5",
-          "deepLinkUrl": "https://www.zee5.com/search?q=Sathyavan%20Savithiri"
-        }
-      ],
-      "trailerUrl": "https://www.youtube.com/watch?v=43hxXUSCIYs"
-    },
-    {
       "id": 1443139,
       "title": "Reality",
       "originalTitle": "రియాలిటీ",
@@ -18667,93 +18316,6 @@
           "name": "Abhishree Sen",
           "character": "Divya",
           "profilePath": null
-        }
-      ],
-      "platforms": [],
-      "trailerUrl": null
-    },
-    {
-      "id": 1680033,
-      "title": "Appa Kutty",
-      "originalTitle": "அப்பா குட்டி",
-      "releaseYear": 2026,
-      "runtimeMinutes": 134,
-      "genres": [
-        "Crime",
-        "Thriller",
-        "Drama"
-      ],
-      "language": "ta",
-      "languageLabel": "Tamil",
-      "rating": 10,
-      "voteCount": 5,
-      "overview": "A father battles through perilous circumstances to protect his daughter, with their deep emotional connection driving the action.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/r7cLAWG82my54sXZI2xJRMLCmng.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/aWARwH4nXTJ4ScaTitGjezD01nM.jpg",
-      "ambientColor": "#ef4444",
-      "isUpcoming": true,
-      "expectedOttDate": "In Theatres • OTT Soon",
-      "ottReleaseNote": "In Theatres • OTT Soon",
-      "cast": [
-        {
-          "id": 237610,
-          "name": "Vijay Antony",
-          "character": "Surya",
-          "profilePath": "https://image.tmdb.org/t/p/w185/e8iZK9GFjDAHWKOQGCcfHWuZFxD.jpg"
-        },
-        {
-          "id": 6735198,
-          "name": "Lithanya",
-          "character": "Diya",
-          "profilePath": "https://image.tmdb.org/t/p/w185/h8rBDNDTv0gJqpNh8Bw4WvI3Nlq.jpg"
-        },
-        {
-          "id": 2320762,
-          "name": "Preethi Asrani",
-          "character": "Anitha",
-          "profilePath": "https://image.tmdb.org/t/p/w185/Akzh39qxDMCdk02iK30QvMZxaWk.jpg"
-        },
-        {
-          "id": 1524296,
-          "name": "Tha. Muruganantham",
-          "character": "Madhi",
-          "profilePath": "https://image.tmdb.org/t/p/w185/oo44A5qWgMTsS2I4Aj2ZqWSJwvB.jpg"
-        },
-        {
-          "id": 1128068,
-          "name": "Bagavathi Perumal",
-          "character": "Muralidharan",
-          "profilePath": "https://image.tmdb.org/t/p/w185/ixK5bTpLOIXc8oJVE1IVMzcJrB2.jpg"
-        },
-        {
-          "id": 2668204,
-          "name": "Jenson Dhivakar",
-          "character": "DiCaprio",
-          "profilePath": "https://image.tmdb.org/t/p/w185/yeVFHXeEQQ5yVQrheJDzZjXhCLW.jpg"
-        },
-        {
-          "id": 1391946,
-          "name": "Muthukumar",
-          "character": "Maari",
-          "profilePath": "https://image.tmdb.org/t/p/w185/oPaJbhh6FqbotLju84LDlZ6ymhu.jpg"
-        },
-        {
-          "id": 144785,
-          "name": "Chitra Lakshmanan",
-          "character": "Doctor",
-          "profilePath": "https://image.tmdb.org/t/p/w185/4gnLdKq9AKkANTj2FWmH8WhMuUi.jpg"
-        },
-        {
-          "id": 973674,
-          "name": "Praveena",
-          "character": "Meghala's Mother",
-          "profilePath": "https://image.tmdb.org/t/p/w185/gFMQzuudrxexXMuUUY0FzQzdkiK.jpg"
-        },
-        {
-          "id": 1779708,
-          "name": "Madhan Kumar Dhakshinamoorthy",
-          "character": "Suresh",
-          "profilePath": "https://image.tmdb.org/t/p/w185/3czfQIWLli5sci1WU8vy33x0Mmn.jpg"
         }
       ],
       "platforms": [],
@@ -19321,91 +18883,607 @@
       "trailerUrl": "https://www.youtube.com/watch?v=w_xelqOAdRk"
     },
     {
-      "id": 1260649,
-      "title": "Jumanji: Open World",
-      "originalTitle": "Jumanji: Open World",
+      "id": 1450342,
+      "title": "Bhogi",
+      "originalTitle": "భోగి",
       "releaseYear": 2026,
-      "runtimeMinutes": 121,
+      "runtimeMinutes": 154,
       "genres": [
-        "Adventure",
-        "Comedy",
-        "Fantasy"
+        "Action",
+        "Drama"
       ],
-      "language": "en",
-      "languageLabel": "English",
-      "rating": 6.9,
-      "voteCount": 118,
-      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/a8xudyesPoFALJ7l56MY27MJivu.jpg",
-      "ambientColor": "#f97316",
-      "isUpcoming": true,
-      "expectedOttDate": "Upcoming Theatrical",
-      "ottReleaseNote": "Upcoming Theatrical",
+      "language": "te",
+      "languageLabel": "Telugu",
+      "rating": 0,
+      "voteCount": 0,
+      "overview": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/vxmMTSkoXSYlBWa7I43APetlnbX.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/4osberDmqjznGiwm6jjaw9AXejw.jpg",
+      "ambientColor": "#d97706",
+      "isUpcoming": false,
+      "ottReleaseNote": "New on Amazon Prime Video",
       "cast": [
         {
-          "id": 18918,
-          "name": "Dwayne Johnson",
-          "character": "Dr. Smolder Bravestone",
-          "profilePath": "https://image.tmdb.org/t/p/w185/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg"
+          "id": 588007,
+          "name": "Sharwanand",
+          "character": "Ganga",
+          "profilePath": "https://image.tmdb.org/t/p/w185/n3unOPLUbyRdSnXUbF6qwVgsnhY.jpg"
         },
         {
-          "id": 55638,
-          "name": "Kevin Hart",
-          "character": "Franklin 'Mouse' Finbar",
-          "profilePath": "https://image.tmdb.org/t/p/w185/byiNydUlM6oP8diA7WMvYbNM7a1.jpg"
+          "id": 1470724,
+          "name": "Anupama Parameswaran",
+          "character": "Sulochana",
+          "profilePath": "https://image.tmdb.org/t/p/w185/7SFJhosXtqf0XAkRGDGf2cceHPn.jpg"
         },
         {
-          "id": 70851,
-          "name": "Jack Black",
-          "character": "Professor Sheldon 'Shelly' Oberon",
-          "profilePath": "https://image.tmdb.org/t/p/w185/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
+          "id": 1906653,
+          "name": "Dimple Hayathi",
+          "character": "Mandaram",
+          "profilePath": "https://image.tmdb.org/t/p/w185/AtC3LCJhcUd873AVABuyY0aEY9a.jpg"
         },
         {
-          "id": 543261,
-          "name": "Karen Gillan",
-          "character": "Ruby Roundhouse",
-          "profilePath": "https://image.tmdb.org/t/p/w185/qYx8CflXVq48nGKX1IJsDrAj0sT.jpg"
+          "id": 2989069,
+          "name": "Dayanand Reddy",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/8rP0hqbamgqPCVkjMhbXtydAYI4.jpg"
         },
         {
-          "id": 934281,
-          "name": "Alex Wolff",
-          "character": "Spencer Gilpin",
-          "profilePath": "https://image.tmdb.org/t/p/w185/7PMu5zFOEH7PqFDzrKThgKD4Ndf.jpg"
+          "id": 2103238,
+          "name": "Rohit Pathak",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/j2tcAbQxjtErT6gtnWgmh2VQdUt.jpg"
         },
         {
-          "id": 1188567,
-          "name": "Morgan Turner",
-          "character": "Martha Kaply",
-          "profilePath": "https://image.tmdb.org/t/p/w185/oIpJr6lOOwixCGfpcTT42n7VKsO.jpg"
+          "id": 503842,
+          "name": "Aadukalam Naren",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/w3a6Qwh6pbnU2j7vJlzpyc2r7Dw.jpg"
         },
         {
-          "id": 1597855,
-          "name": "Madison Iseman",
-          "character": "Bethany",
-          "profilePath": "https://image.tmdb.org/t/p/w185/AfFSYlXXbcXnRj6k8Mheffw7HiF.jpg"
+          "id": 1477614,
+          "name": "Sharath Lohitashwa",
+          "character": "Patel",
+          "profilePath": "https://image.tmdb.org/t/p/w185/xsjwJYo0iag5EVjMrRpJ9PiBThi.jpg"
         },
         {
-          "id": 1160181,
-          "name": "Ser'Darius Blain",
-          "character": "Anthony 'Fridge' Johnson",
-          "profilePath": "https://image.tmdb.org/t/p/w185/4INvD4RYdjGCznboNgdyfWA6dpG.jpg"
+          "id": 182174,
+          "name": "Lal",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/ds3eeWA56YFeeuWP6WUs1ok58FK.jpg"
         },
         {
-          "id": 1695070,
-          "name": "Brittany O'Grady",
-          "character": "Princess Jewell",
-          "profilePath": "https://image.tmdb.org/t/p/w185/bNuz4XvSbvYw229j9gkO24qzsQm.jpg"
+          "id": 1179742,
+          "name": "Avinash",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/uvDw1elYkPDooFNnq6yHJKBhz6s.jpg"
+        }
+      ],
+      "platforms": [
+        {
+          "key": "prime",
+          "name": "Amazon Prime Video",
+          "deepLinkUrl": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Bhogi"
+        }
+      ],
+      "trailerUrl": null
+    },
+    {
+      "id": 718833,
+      "title": "Bokshi",
+      "originalTitle": "बोक्सी",
+      "releaseYear": 2026,
+      "runtimeMinutes": 142,
+      "genres": [
+        "Horror",
+        "Drama"
+      ],
+      "language": "hi",
+      "languageLabel": "Hindi",
+      "rating": 10,
+      "voteCount": 1,
+      "overview": "Anahita, traumatised by the brutal disappearance of her mother, finds comfort in Shalini, her history teacher. On an unconventional school excursion to a mysterious prehistoric site, she confronts her terrifying destiny.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/iHYu4aCDIjnt6aa5WmKZvmDPJvh.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/x7WIdVKmWpablnx6TJcrUprosAK.jpg",
+      "ambientColor": "#e11d48",
+      "isUpcoming": true,
+      "expectedOttDate": "In Theatres • OTT Soon",
+      "ottReleaseNote": "In Theatres • OTT Soon",
+      "cast": [
+        {
+          "id": 3529304,
+          "name": "Prasanna Bisht",
+          "character": "Anahita",
+          "profilePath": "https://image.tmdb.org/t/p/w185/2Y3yCH7EswDLekyoexZ7hxxfJiD.jpg"
         },
         {
-          "id": 39659,
-          "name": "Burn Gorman",
-          "character": "Ambrose Slyke",
-          "profilePath": "https://image.tmdb.org/t/p/w185/dri6CT3JlJk13cbLREUFiDwpP0M.jpg"
+          "id": 1795074,
+          "name": "Mansi Multani",
+          "character": "Shalini",
+          "profilePath": "https://image.tmdb.org/t/p/w185/l6QOJLPK6ijdmDjln0u2CufakFC.jpg"
+        },
+        {
+          "id": 2058170,
+          "name": "Swaroopa Ghosh",
+          "character": "Kadambari",
+          "profilePath": "https://image.tmdb.org/t/p/w185/12p3p0GMDagVZvelK4RgZfZ3pJt.jpg"
+        },
+        {
+          "id": 1875573,
+          "name": "Rohit Tiwari",
+          "character": "Lalit",
+          "profilePath": null
+        },
+        {
+          "id": 4602192,
+          "name": "Sandeep Shridhar Dhabale",
+          "character": "Avinash",
+          "profilePath": null
+        },
+        {
+          "id": 85603,
+          "name": "Shernaz Patel",
+          "character": "Bokshi (voice)",
+          "profilePath": "https://image.tmdb.org/t/p/w185/rmF9GXYp2gaXOtXhAs3cscv1604.jpg"
+        },
+        {
+          "id": 4170969,
+          "name": "Siddharth Shaw",
+          "character": "Rishav",
+          "profilePath": null
+        },
+        {
+          "id": 4602195,
+          "name": "Trishala Tamang",
+          "character": "Punam",
+          "profilePath": null
+        },
+        {
+          "id": 4602196,
+          "name": "Shivangi Vyas",
+          "character": "Nisha",
+          "profilePath": null
+        },
+        {
+          "id": 4602200,
+          "name": "Gaurangi Vyas",
+          "character": "Misha",
+          "profilePath": null
         }
       ],
       "platforms": [],
-      "trailerUrl": "https://www.youtube.com/watch?v=5wFPepAUR3c"
+      "trailerUrl": "https://www.youtube.com/watch?v=_WKwVQnoutg"
+    },
+    {
+      "id": 1504630,
+      "title": "Mysaa",
+      "originalTitle": "మైసా",
+      "releaseYear": 2026,
+      "runtimeMinutes": 150,
+      "genres": [
+        "Action",
+        "Drama",
+        "Thriller"
+      ],
+      "language": "te",
+      "languageLabel": "Telugu",
+      "rating": 0,
+      "voteCount": 0,
+      "overview": "A fearless young police officer faces institutional corruption and political unrest in her pursuit of a serial killer with links to her own tragic past.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/rJa7VbffwJcGatv7bFISTlma5FQ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/9izlbZYeFAciUgUFRY1hrXPEDc2.jpg",
+      "ambientColor": "#d97706",
+      "isUpcoming": true,
+      "expectedOttDate": "In Theatres • OTT Soon",
+      "ottReleaseNote": "In Theatres • OTT Soon",
+      "cast": [
+        {
+          "id": 1752056,
+          "name": "Rashmika Mandanna",
+          "character": "Mysaa",
+          "profilePath": "https://image.tmdb.org/t/p/w185/lj16BGfdqygHF8PZVt2KO8GUXn1.jpg"
+        },
+        {
+          "id": 1275608,
+          "name": "Easwari Rao",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/fjyvQ45YZcovy2Egj2eux8UiuHU.jpg"
+        },
+        {
+          "id": 1052322,
+          "name": "Rahul Ravindran",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/ejAiUB2QUhiOaGfDPgAM505R5uY.jpg"
+        },
+        {
+          "id": 585397,
+          "name": "Samuthirakani",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/z8mU71yAUfVLgKWHorsTIsyQwnt.jpg"
+        },
+        {
+          "id": 586629,
+          "name": "Rao Ramesh",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/jzO0wN21tEcmz0haekvliQU91JM.jpg"
+        },
+        {
+          "id": 2527539,
+          "name": "Shiva Kandukuri",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/AlMXJvZE1Td0KlF2FQCUrQxdEZl.jpg"
+        },
+        {
+          "id": 6691948,
+          "name": "Karthik Ranjini",
+          "character": "Cast",
+          "profilePath": null
+        },
+        {
+          "id": 3152506,
+          "name": "Tarak Ponnappa",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/aDIglGyZgmTbrLbva0vtgy96K3X.jpg"
+        },
+        {
+          "id": 1602154,
+          "name": "Nidhi Singh",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/27TsC4ndf9AM9iQuZbhuh8j9ynN.jpg"
+        },
+        {
+          "id": 1266840,
+          "name": "Guru Somasundaram",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/eqjEcc6LnZI5teGwOrrArAr5vko.jpg"
+        }
+      ],
+      "platforms": [],
+      "trailerUrl": "https://www.youtube.com/watch?v=NacYvYkzUs0"
+    },
+    {
+      "id": 1859873,
+      "title": "Modern Missamma",
+      "originalTitle": "Modern Missamma",
+      "releaseYear": 2026,
+      "runtimeMinutes": 122,
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "language": "te",
+      "languageLabel": "Telugu",
+      "rating": 0,
+      "voteCount": 0,
+      "overview": "Gowtham, a site engineer who is ready to settle down, meets Viha, a young woman who wants nothing to do with marriage. As he digs into the reason behind her stand, their clash of views turns into a playful romantic tug-of-war.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/ydzcGS9KTMbifTeShHGOPdOd7k3.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/1ADKeeDP3dJxEgSoNI9z55j45Nx.jpg",
+      "ambientColor": "#d97706",
+      "isUpcoming": true,
+      "expectedOttDate": "In Theatres • OTT Soon",
+      "ottReleaseNote": "In Theatres • OTT Soon",
+      "cast": [
+        {
+          "id": 3244814,
+          "name": "Harsha Narra",
+          "character": "Gowtham",
+          "profilePath": "https://image.tmdb.org/t/p/w185/rigFwm1NkvTTEkL53eYtx0d8BfA.jpg"
+        },
+        {
+          "id": 5523765,
+          "name": "Tanmai Khushi",
+          "character": "Viha",
+          "profilePath": null
+        },
+        {
+          "id": 1332986,
+          "name": "Shiju",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/nPF4lLVsdwGdgvIHIAxlTq3SeLQ.jpg"
+        },
+        {
+          "id": 1972410,
+          "name": "Pramodini Pammi",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/5678celBmFlkvoaUbRf5fUnBNHx.jpg"
+        },
+        {
+          "id": 6423626,
+          "name": "Harika",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/y7ujuzC4nXWrYcUnHNVDtwOG2JQ.jpg"
+        },
+        {
+          "id": 2547605,
+          "name": "Bhadram",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/6QHbHMBTsysO1vO2liDF25NRQzT.jpg"
+        },
+        {
+          "id": 2249477,
+          "name": "Sivannarayana Naripeddi",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/nqG9wFjXEool9NLPRrUsnZbjm72.jpg"
+        },
+        {
+          "id": 1289131,
+          "name": "Rakesh Rachakonda",
+          "character": "Cast",
+          "profilePath": null
+        },
+        {
+          "id": 4524872,
+          "name": "Divya Chalamalasetty",
+          "character": "Cast",
+          "profilePath": null
+        },
+        {
+          "id": 6716476,
+          "name": "Priyanka Gaviri",
+          "character": "Cast",
+          "profilePath": null
+        }
+      ],
+      "platforms": [],
+      "trailerUrl": "https://www.youtube.com/watch?v=uz2bfosI8mM"
+    },
+    {
+      "id": 1607621,
+      "title": "Arjunan Per Paththu",
+      "originalTitle": "அர்ஜுனன்  பேர் பத்து",
+      "releaseYear": 2027,
+      "runtimeMinutes": 0,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "language": "ta",
+      "languageLabel": "Tamil",
+      "rating": 0,
+      "voteCount": 0,
+      "overview": "Arjunan, who witnessed his parents being killed by lightning in front of his eyes, cannot bear the shock and arrives in Chennai from his hometown Madurai. Arjunan, who joined a kayalang shop in Chennai, starts to love a woman. Before marrying that woman, he was a worker and wanted to become an entrepreneur. He gave away all the money he had saved up until then and bought an old Tata Ace and married the woman he loved. Arjuna happily starts driving the vehicle, thinking that his life has become as happy as he thought it would be. Arjuna, who has been facing constant problems with that old vehicle, realizes that he has been completely cheated in buying the vehicle. He brings together all those who have been affected like him and exposes all the frauds in buying and selling old vehicles, seeking justice for himself and all those who have been cheated like him.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/bhTfgftrdyo8doIfEPHlnkfZ9pB.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/bI9hY9LOpegpsDCXq4B4UFf5ukr.jpg",
+      "ambientColor": "#ef4444",
+      "isUpcoming": true,
+      "expectedOttDate": "In Theatres • OTT Soon",
+      "ottReleaseNote": "In Theatres • OTT Soon",
+      "cast": [
+        {
+          "id": 1540764,
+          "name": "Yogi Babu",
+          "character": "Arjunan",
+          "profilePath": "https://image.tmdb.org/t/p/w185/4UMOPd8NqGfKp19VQHsnIzlSRUl.jpg"
+        },
+        {
+          "id": 6329587,
+          "name": "Anamika Mahi",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/hNn0aHuMaYmaVBZqWltoe87BYau.jpg"
+        },
+        {
+          "id": 1306567,
+          "name": "Kaali Venkat",
+          "character": "Guarantor",
+          "profilePath": "https://image.tmdb.org/t/p/w185/5TPRkYe5sQ2vx8UG4K2U4vm2UIm.jpg"
+        },
+        {
+          "id": 1124964,
+          "name": "Aruldoss",
+          "character": "Sub Inspector",
+          "profilePath": "https://image.tmdb.org/t/p/w185/gDMVbi6reJPolJm9qtqYwTWyh4p.jpg"
+        },
+        {
+          "id": 1779708,
+          "name": "Madhan Kumar Dhakshinamoorthy",
+          "character": "Maternal Uncle",
+          "profilePath": "https://image.tmdb.org/t/p/w185/3czfQIWLli5sci1WU8vy33x0Mmn.jpg"
+        },
+        {
+          "id": 587732,
+          "name": "Subramaniam Siva",
+          "character": "Mechanic",
+          "profilePath": "https://image.tmdb.org/t/p/w185/uYeEk3HAXFBkL8yB4scXXfi6xQU.jpg"
+        },
+        {
+          "id": 3239105,
+          "name": "Myna Nandhini",
+          "character": "Moneylender",
+          "profilePath": "https://image.tmdb.org/t/p/w185/vb0p8FzAarU21ZF57Jpjr7rosDp.jpg"
+        },
+        {
+          "id": 4899992,
+          "name": "M. Soundarya Saravanan",
+          "character": "Aththar's Mother",
+          "profilePath": "https://image.tmdb.org/t/p/w185/cOa5w5K1wHaxqkpanAllPX54BLq.jpg"
+        },
+        {
+          "id": 1288104,
+          "name": "Sendrayan",
+          "character": "Chasispunchman",
+          "profilePath": "https://image.tmdb.org/t/p/w185/kpuJuLUNYjUIYYMadSuINh7VT95.jpg"
+        },
+        {
+          "id": 1827572,
+          "name": "Hello Kandasamy",
+          "character": "Gurunathar",
+          "profilePath": "https://image.tmdb.org/t/p/w185/1JeffEERsUezQZK8zh13VhVqzQF.jpg"
+        }
+      ],
+      "platforms": [],
+      "trailerUrl": null
+    },
+    {
+      "id": 1404362,
+      "title": "Mr. Bhaarath",
+      "originalTitle": "மிஸ்டர் பாரத்",
+      "releaseYear": 2026,
+      "runtimeMinutes": 133,
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "language": "ta",
+      "languageLabel": "Tamil",
+      "rating": 7,
+      "voteCount": 1,
+      "overview": "Two siblings share a unique bond where, according to their zodiac signs, any good fortune experienced by one is believed to be reflected in the other's life. Believing in this connection, they decide to get married at the same time. However, their plans take an unexpected turn when one sibling's childish behavior creates a series of complications, leading to emotional and family conflicts that put both weddings at risk.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/dtCv7ukIeiein6GKpIVjSzn6qA5.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/45Q19WqB1yRtOjKiyNibPDbRQKT.jpg",
+      "ambientColor": "#ef4444",
+      "isUpcoming": true,
+      "expectedOttDate": "In Theatres • OTT Soon",
+      "ottReleaseNote": "In Theatres • OTT Soon",
+      "cast": [
+        {
+          "id": 3730157,
+          "name": "Bhaarath",
+          "character": "Bhaarath",
+          "profilePath": "https://image.tmdb.org/t/p/w185/5TBgXpfiNwsbXaFQtZwpN6BWpb8.jpg"
+        },
+        {
+          "id": 3279864,
+          "name": "Samyuktha Viswanathan",
+          "character": "Venu",
+          "profilePath": "https://image.tmdb.org/t/p/w185/poEXJ3oa8w41GDPahOX39gJR92U.jpg"
+        },
+        {
+          "id": 1006024,
+          "name": "Balasaravanan",
+          "character": "Saravanan",
+          "profilePath": "https://image.tmdb.org/t/p/w185/1Hyg5Src1SQnVw9E3g0QHMUydVx.jpg"
+        },
+        {
+          "id": 5127133,
+          "name": "Nidhi Pradeep",
+          "character": "Sandhiya",
+          "profilePath": "https://image.tmdb.org/t/p/w185/utOtK4WdI67rUCuLPkWXtXnI55G.jpg"
+        },
+        {
+          "id": 581075,
+          "name": "Sundarrajan",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/huopz8ux5zc04ND5FxE0Ph6rHB0.jpg"
+        },
+        {
+          "id": 3386074,
+          "name": "Adithya Kathir",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/yLg6XTpKRra164XLYypPlnn0owR.jpg"
+        },
+        {
+          "id": 5784059,
+          "name": "Sibi Chakravarthy",
+          "character": "Cast",
+          "profilePath": null
+        },
+        {
+          "id": 2273443,
+          "name": "Chutti Aravind",
+          "character": "Cast",
+          "profilePath": null
+        },
+        {
+          "id": 1465440,
+          "name": "Linga",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/tjSJ5tLNOTChDLTvph6uxWybley.jpg"
+        },
+        {
+          "id": 1441730,
+          "name": "R. Ravi Kumar",
+          "character": "Dr. R. Ravi Kumar",
+          "profilePath": null
+        }
+      ],
+      "platforms": [],
+      "trailerUrl": "https://www.youtube.com/watch?v=FYC3FA3v11E"
+    },
+    {
+      "id": 1752428,
+      "title": "Paathira Kurukkan",
+      "originalTitle": "പാതിരാ കുറുക്കൻ",
+      "releaseYear": 2026,
+      "runtimeMinutes": 0,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "language": "ml",
+      "languageLabel": "Malayalam",
+      "rating": 0,
+      "voteCount": 0,
+      "overview": "When a bizarre crisis traps two police officers, a Hindu monk, and a traditional Muslim man together, their unlikely alliance sparks a chain of humorous misadventures as they try to escape.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/fOpLS4E2TguBY851n0Q63gBU77M.jpg",
+      "backdropUrl": null,
+      "ambientColor": "#10b981",
+      "isUpcoming": true,
+      "expectedOttDate": "In Theatres • OTT Soon",
+      "ottReleaseNote": "In Theatres • OTT Soon",
+      "cast": [
+        {
+          "id": 82733,
+          "name": "Mukesh",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/pr71Cnvv2ouNKGDRmfPoMnSgWlh.jpg"
+        },
+        {
+          "id": 111669,
+          "name": "Jagadish",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/ml3XX5bWPIdHUPvqhW2MYYZ8H7Y.jpg"
+        },
+        {
+          "id": 584625,
+          "name": "Ashokan",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/xtluHzXM8msExrEHUYOEAiYmEqK.jpg"
+        },
+        {
+          "id": 111668,
+          "name": "Siddique",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/tMv7QsmYlXAXtP75D3eIxXHpgTv.jpg"
+        },
+        {
+          "id": 1061913,
+          "name": "Indrans",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/vs5Acy2hJ4dWoM3xRGdnFKdVXzw.jpg"
+        },
+        {
+          "id": 1819090,
+          "name": "Nirmal Palazhi",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/trWP0Ap0mRnJepUQMflKZ1KFNbR.jpg"
+        },
+        {
+          "id": 1873703,
+          "name": "Riyas Narmakala",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/35SrhblGevF6eLrXtnhZSgyF8d1.jpg"
+        },
+        {
+          "id": 2368208,
+          "name": "Sudheer Paravoor",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/97rWmHoGzFU1QfaxqRowmG0gmDP.jpg"
+        },
+        {
+          "id": 4592430,
+          "name": "Kutty Akhil",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/3VBM6XLenWPnqeMIhcf8aVg4gu9.jpg"
+        },
+        {
+          "id": 2180512,
+          "name": "Aneesh Gopal",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/mYnnfmNDo87ucIWDA2jKpGKl7gK.jpg"
+        }
+      ],
+      "platforms": [],
+      "trailerUrl": null
     },
     {
       "id": 1300926,
@@ -19420,8 +19498,8 @@
       ],
       "language": "en",
       "languageLabel": "English",
-      "rating": 7.1,
-      "voteCount": 17,
+      "rating": 6.9,
+      "voteCount": 16,
       "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
@@ -19508,7 +19586,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.2,
-      "voteCount": 33,
+      "voteCount": 35,
       "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
@@ -19579,7 +19657,7 @@
         }
       ],
       "platforms": [],
-      "trailerUrl": "https://www.youtube.com/watch?v=lF9n06SMDPU"
+      "trailerUrl": "https://www.youtube.com/watch?v=WQmAWpDTuGQ"
     },
     {
       "id": 1492198,
@@ -19593,9 +19671,9 @@
       ],
       "language": "en",
       "languageLabel": "English",
-      "rating": 7.3,
+      "rating": 7.2,
       "voteCount": 4,
-      "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
+      "overview": "The story of Ilya Sutskever, who confounded OpenAi alongside Sam Altman in 2015. The film traces Sutskever's career, from his initial meeting with Ai pioneer Geoffrey Hinton to his leading role in the 5 day ouster of Altman as CEO.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
       "ambientColor": "#f97316",
@@ -19841,179 +19919,6 @@
       "trailerUrl": null
     },
     {
-      "id": 1504630,
-      "title": "Mysaa",
-      "originalTitle": "మైసా",
-      "releaseYear": 2027,
-      "runtimeMinutes": 150,
-      "genres": [
-        "Action",
-        "Drama",
-        "Thriller"
-      ],
-      "language": "te",
-      "languageLabel": "Telugu",
-      "rating": 0,
-      "voteCount": 0,
-      "overview": "A fearless young police officer faces institutional corruption and political unrest in her pursuit of a serial killer with links to her own tragic past.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/rJa7VbffwJcGatv7bFISTlma5FQ.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/9izlbZYeFAciUgUFRY1hrXPEDc2.jpg",
-      "ambientColor": "#d97706",
-      "isUpcoming": true,
-      "expectedOttDate": "Upcoming Theatrical",
-      "ottReleaseNote": "Upcoming Theatrical",
-      "cast": [
-        {
-          "id": 1752056,
-          "name": "Rashmika Mandanna",
-          "character": "Mysaa",
-          "profilePath": "https://image.tmdb.org/t/p/w185/lj16BGfdqygHF8PZVt2KO8GUXn1.jpg"
-        },
-        {
-          "id": 1275608,
-          "name": "Easwari Rao",
-          "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/fjyvQ45YZcovy2Egj2eux8UiuHU.jpg"
-        },
-        {
-          "id": 1052322,
-          "name": "Rahul Ravindran",
-          "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/ejAiUB2QUhiOaGfDPgAM505R5uY.jpg"
-        },
-        {
-          "id": 585397,
-          "name": "Samuthirakani",
-          "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/z8mU71yAUfVLgKWHorsTIsyQwnt.jpg"
-        },
-        {
-          "id": 586629,
-          "name": "Rao Ramesh",
-          "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/jzO0wN21tEcmz0haekvliQU91JM.jpg"
-        },
-        {
-          "id": 2527539,
-          "name": "Shiva Kandukuri",
-          "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/AlMXJvZE1Td0KlF2FQCUrQxdEZl.jpg"
-        },
-        {
-          "id": 6691948,
-          "name": "Karthik Ranjini",
-          "character": "Cast",
-          "profilePath": null
-        },
-        {
-          "id": 3152506,
-          "name": "Tarak Ponnappa",
-          "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/aDIglGyZgmTbrLbva0vtgy96K3X.jpg"
-        },
-        {
-          "id": 1602154,
-          "name": "Nidhi Singh",
-          "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/27TsC4ndf9AM9iQuZbhuh8j9ynN.jpg"
-        },
-        {
-          "id": 1266840,
-          "name": "Guru Somasundaram",
-          "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/eqjEcc6LnZI5teGwOrrArAr5vko.jpg"
-        }
-      ],
-      "platforms": [],
-      "trailerUrl": "https://www.youtube.com/watch?v=NacYvYkzUs0"
-    },
-    {
-      "id": 1607621,
-      "title": "Arjunan Per Paththu",
-      "originalTitle": "அர்ஜுனன்  பேர் பத்து",
-      "releaseYear": 2027,
-      "runtimeMinutes": 0,
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "language": "ta",
-      "languageLabel": "Tamil",
-      "rating": 0,
-      "voteCount": 0,
-      "overview": "Arjunan, who witnessed his parents being killed by lightning in front of his eyes, cannot bear the shock and arrives in Chennai from his hometown Madurai. Arjunan, who joined a kayalang shop in Chennai, starts to love a woman. Before marrying that woman, he was a worker and wanted to become an entrepreneur. He gave away all the money he had saved up until then and bought an old Tata Ace and married the woman he loved. Arjuna happily starts driving the vehicle, thinking that his life has become as happy as he thought it would be. Arjuna, who has been facing constant problems with that old vehicle, realizes that he has been completely cheated in buying the vehicle. He brings together all those who have been affected like him and exposes all the frauds in buying and selling old vehicles, seeking justice for himself and all those who have been cheated like him.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/bhTfgftrdyo8doIfEPHlnkfZ9pB.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/bI9hY9LOpegpsDCXq4B4UFf5ukr.jpg",
-      "ambientColor": "#ef4444",
-      "isUpcoming": true,
-      "expectedOttDate": "Upcoming Theatrical",
-      "ottReleaseNote": "Upcoming Theatrical",
-      "cast": [
-        {
-          "id": 1540764,
-          "name": "Yogi Babu",
-          "character": "Arjunan",
-          "profilePath": "https://image.tmdb.org/t/p/w185/4UMOPd8NqGfKp19VQHsnIzlSRUl.jpg"
-        },
-        {
-          "id": 6329587,
-          "name": "Anamika Mahi",
-          "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/hNn0aHuMaYmaVBZqWltoe87BYau.jpg"
-        },
-        {
-          "id": 1306567,
-          "name": "Kaali Venkat",
-          "character": "Guarantor",
-          "profilePath": "https://image.tmdb.org/t/p/w185/5TPRkYe5sQ2vx8UG4K2U4vm2UIm.jpg"
-        },
-        {
-          "id": 1124964,
-          "name": "Aruldoss",
-          "character": "Sub Inspector",
-          "profilePath": "https://image.tmdb.org/t/p/w185/gDMVbi6reJPolJm9qtqYwTWyh4p.jpg"
-        },
-        {
-          "id": 1779708,
-          "name": "Madhan Kumar Dhakshinamoorthy",
-          "character": "Maternal Uncle",
-          "profilePath": "https://image.tmdb.org/t/p/w185/3czfQIWLli5sci1WU8vy33x0Mmn.jpg"
-        },
-        {
-          "id": 587732,
-          "name": "Subramaniam Siva",
-          "character": "Mechanic",
-          "profilePath": "https://image.tmdb.org/t/p/w185/uYeEk3HAXFBkL8yB4scXXfi6xQU.jpg"
-        },
-        {
-          "id": 3239105,
-          "name": "Myna Nandhini",
-          "character": "Moneylender",
-          "profilePath": "https://image.tmdb.org/t/p/w185/vb0p8FzAarU21ZF57Jpjr7rosDp.jpg"
-        },
-        {
-          "id": 4899992,
-          "name": "M. Soundarya Saravanan",
-          "character": "Aththar's Mother",
-          "profilePath": "https://image.tmdb.org/t/p/w185/cOa5w5K1wHaxqkpanAllPX54BLq.jpg"
-        },
-        {
-          "id": 1288104,
-          "name": "Sendrayan",
-          "character": "Chasispunchman",
-          "profilePath": "https://image.tmdb.org/t/p/w185/kpuJuLUNYjUIYYMadSuINh7VT95.jpg"
-        },
-        {
-          "id": 1827572,
-          "name": "Hello Kandasamy",
-          "character": "Gurunathar",
-          "profilePath": "https://image.tmdb.org/t/p/w185/1JeffEERsUezQZK8zh13VhVqzQF.jpg"
-        }
-      ],
-      "platforms": [],
-      "trailerUrl": null
-    },
-    {
       "id": 1606196,
       "title": "Gladiators",
       "originalTitle": "கிளாடியேட்டர்ஸ்",
@@ -20248,87 +20153,6 @@
       "trailerUrl": null
     },
     {
-      "id": 1827631,
-      "title": "Navoria",
-      "originalTitle": "நவோரியா",
-      "releaseYear": 2027,
-      "runtimeMinutes": 0,
-      "genres": [
-        "Adventure",
-        "Comedy",
-        "Fantasy"
-      ],
-      "language": "ta",
-      "languageLabel": "Tamil",
-      "rating": 0,
-      "voteCount": 0,
-      "overview": "Adhi and his friends travel to their native place and enter a mountainous cave, where they discover mystical elements and a Yogi who tells them they've been chosen for a mission by a force called Navoria.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/zaVVxC1i3chs8ZX0GN38Bhdy91o.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/yPYox9qokh0W9haw6Q74Dh0BV5R.jpg",
-      "ambientColor": "#ef4444",
-      "isUpcoming": true,
-      "expectedOttDate": "Upcoming Theatrical",
-      "ottReleaseNote": "Upcoming Theatrical",
-      "cast": [
-        {
-          "id": 1020064,
-          "name": "Vimal",
-          "character": "Adhi",
-          "profilePath": "https://image.tmdb.org/t/p/w185/qEdTjIrjdECJs29FoU0DuS3Monu.jpg"
-        },
-        {
-          "id": 1761893,
-          "name": "Ann Sheetal",
-          "character": "Abhi",
-          "profilePath": "https://image.tmdb.org/t/p/w185/cg4y0L9qSWySIz8uvDcbarwdHVw.jpg"
-        },
-        {
-          "id": 1114574,
-          "name": "Aari Arujunan",
-          "character": "Gowthama Rajarajan",
-          "profilePath": "https://image.tmdb.org/t/p/w185/y6jpT7JzjTiKQhoY2iWzohekO8f.jpg"
-        },
-        {
-          "id": 1006024,
-          "name": "Balasaravanan",
-          "character": "Prem",
-          "profilePath": "https://image.tmdb.org/t/p/w185/1Hyg5Src1SQnVw9E3g0QHMUydVx.jpg"
-        },
-        {
-          "id": 131262,
-          "name": "Nizhalgal Ravi",
-          "character": "Siththar",
-          "profilePath": "https://image.tmdb.org/t/p/w185/g62k2PPCRcet0PhagJxS3rFTpdK.jpg"
-        },
-        {
-          "id": 1114589,
-          "name": "Thambi Ramaiah",
-          "character": "Mama",
-          "profilePath": "https://image.tmdb.org/t/p/w185/murNGZdySdA7uKgLBeMwOK4wEdg.jpg"
-        },
-        {
-          "id": 581074,
-          "name": "Vadivukarasi",
-          "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/cGfFXJ20h1KECAzSPfo7zURtdqI.jpg"
-        },
-        {
-          "id": 584919,
-          "name": "Balaji Sakthivel",
-          "character": "Malaimuzhungi",
-          "profilePath": "https://image.tmdb.org/t/p/w185/d4j8H4uYjQMTRMxw8CIN9igIE7.jpg"
-        },
-        {
-          "id": 544893,
-          "name": "Appukutty",
-          "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/h1sEZQ9YngsRramueHwNaHg2oFQ.jpg"
-        }
-      ],
-      "platforms": [],
-      "trailerUrl": null
-    },
-    {
       "id": 1618208,
       "title": "George Krish",
       "originalTitle": "జార్జ్ క్రిష్",
@@ -20414,86 +20238,69 @@
       "trailerUrl": null
     },
     {
-      "id": 1692461,
-      "title": "Marriage Story",
-      "originalTitle": "Marriage Story",
+      "id": 1235057,
+      "title": "Love & War",
+      "originalTitle": "Love & War",
       "releaseYear": 2027,
-      "runtimeMinutes": 117,
+      "runtimeMinutes": 0,
       "genres": [
+        "Romance",
         "Drama",
-        "Comedy"
+        "War"
       ],
-      "language": "ta",
-      "languageLabel": "Tamil",
+      "language": "hi",
+      "languageLabel": "Hindi",
       "rating": 0,
       "voteCount": 0,
-      "overview": "Set in 2015, the story follows Darshan and Kavi, long-time lovers who met in college. When Kavi's family arranges her marriage, the couple decides to elope. With the help of his friends, Darshan plans to take Kavi away from Chennai, but betrayal and deception threaten their relationship. Even Kavi's closest friend, Rinisha, becomes caught in the conflict. The story culminates in an emotional climax that reveals whether Darshan and Kavi are able to get married.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/dHm0rBFVjzP88lbkrH5AQuQ85Td.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/67j6kFwjJeBgjRaBHBqx8OzAcxq.jpg",
-      "ambientColor": "#ef4444",
+      "overview": "Two strong-willed Army officers find their lives intertwined with a woman, forming a complicated love triangle.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/eNNsYveQyZduWb37KG8WMOlaVgJ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/7h1Loq7Fdvtp8a1yljnoyqCNzu8.jpg",
+      "ambientColor": "#e11d48",
       "isUpcoming": true,
       "expectedOttDate": "Upcoming Theatrical",
       "ottReleaseNote": "Upcoming Theatrical",
       "cast": [
         {
-          "id": 4572005,
-          "name": "S. P. Siddharth",
-          "character": "Dharshan",
-          "profilePath": null
+          "id": 85034,
+          "name": "Ranbir Kapoor",
+          "character": "Samar",
+          "profilePath": "https://image.tmdb.org/t/p/w185/ymYNHV9luwgyrw17NXHqbOWTQkg.jpg"
         },
         {
-          "id": 5709257,
-          "name": "Shabanaa Shahjahan",
-          "character": "Kavi",
-          "profilePath": "https://image.tmdb.org/t/p/w185/ruzDCZ7p8wjp8Al4mQCdII3m6SF.jpg"
+          "id": 1108120,
+          "name": "Alia Bhatt",
+          "character": "Rozy",
+          "profilePath": "https://image.tmdb.org/t/p/w185/ifxfTcn81AD0z0Zaq0MqBG1f4QQ.jpg"
         },
         {
-          "id": 4024889,
-          "name": "Deepika Venkatachalam",
-          "character": "Rinisha",
-          "profilePath": "https://image.tmdb.org/t/p/w185/oBzg3FZ3b63IH05DHJMCqFsEX05.jpg"
+          "id": 1469935,
+          "name": "Vicky Kaushal",
+          "character": "Karam",
+          "profilePath": "https://image.tmdb.org/t/p/w185/hKSa4DWEAD7DYhABYGwjPmxdpAY.jpg"
         },
         {
-          "id": 130111,
-          "name": "Nassar",
+          "id": 86892,
+          "name": "Supriya Pathak",
           "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/p3I0tSQY3C5qZW3NzFfbpjKPNL6.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/cDvNa9XL425kBiyT4xqRGM8kK4H.jpg"
         },
         {
-          "id": 131262,
-          "name": "Nizhalgal Ravi",
+          "id": 86508,
+          "name": "Ashutosh Rana",
           "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/g62k2PPCRcet0PhagJxS3rFTpdK.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/jFlhAoEP3KGEXO3SXCA4YLM2Goc.jpg"
         },
         {
-          "id": 2813574,
-          "name": "Vatsan M Natarajan",
+          "id": 1055969,
+          "name": "Krishna Abhishek",
           "character": "Cast",
-          "profilePath": null
+          "profilePath": "https://image.tmdb.org/t/p/w185/2wJ0f2nJXUdVQ7R6NHQdXiIu4YE.jpg"
         },
         {
-          "id": 5910043,
-          "name": "Ayaz Khan",
+          "id": 6231838,
+          "name": "Prithvi Singh",
           "character": "Cast",
-          "profilePath": null
-        },
-        {
-          "id": 6242740,
-          "name": "RJ Amuthan",
-          "character": "Cast",
-          "profilePath": null
-        },
-        {
-          "id": 6242742,
-          "name": "Vignesh Ravi",
-          "character": "Cast",
-          "profilePath": null
-        },
-        {
-          "id": 5876189,
-          "name": "G. Mani",
-          "character": "Cast",
-          "profilePath": null
+          "profilePath": "https://image.tmdb.org/t/p/w185/eaY9dRn2AHRkENb6aI81lJTFtuc.jpg"
         }
       ],
       "platforms": [],
@@ -20596,7 +20403,7 @@
       "rating": 0,
       "voteCount": 0,
       "overview": "Two friends chasing financial freedom dive into the unpredictable world of gambling.",
-      "posterUrl": null,
+      "posterUrl": "https://image.tmdb.org/t/p/w500/cLsXtDvXPhGmC8b3lIIkkPisNDq.jpg",
       "backdropUrl": null,
       "ambientColor": "#d97706",
       "isUpcoming": true,
@@ -20638,86 +20445,49 @@
       "trailerUrl": null
     },
     {
-      "id": 1403738,
-      "title": "VISA - Vintara Saradaga",
-      "originalTitle": "వీసా - వింటారా సరదాగా",
+      "id": 1755813,
+      "title": "Shri Ram Janmabhoomi",
+      "originalTitle": "श्री राम जन्मभूमि",
       "releaseYear": 2027,
       "runtimeMinutes": 0,
       "genres": [
-        "Romance",
-        "Drama"
+        "History"
       ],
-      "language": "te",
-      "languageLabel": "Telugu",
+      "language": "hi",
+      "languageLabel": "Hindi",
       "rating": 0,
       "voteCount": 0,
-      "overview": "No synopsis available.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/xFtZJlvvdYn4sU7YyoxQNpLdpua.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/hEM5xBJhcAZO0M42pN7UySg973Z.jpg",
-      "ambientColor": "#d97706",
+      "overview": "A historical drama chronicling the centuries-long Ayodhya Ram Janmabhoomi movement, karsevaks, and events leading to the Ram Mandir.",
+      "posterUrl": null,
+      "backdropUrl": null,
+      "ambientColor": "#e11d48",
       "isUpcoming": true,
       "expectedOttDate": "Upcoming Theatrical",
       "ottReleaseNote": "Upcoming Theatrical",
       "cast": [
         {
-          "id": 3165012,
-          "name": "Ashok Galla",
-          "character": "Dhanunjay",
-          "profilePath": "https://image.tmdb.org/t/p/w185/yiJJ796qIU2Y3clVt2Hrvpt7pvM.jpg"
+          "id": 6217,
+          "name": "Anupam Kher",
+          "character": "Ashok Singhal",
+          "profilePath": "https://image.tmdb.org/t/p/w185/kgU5Ap1Kf9RnicB5DMcXEZqed2f.jpg"
         },
         {
-          "id": 2934345,
-          "name": "Sri Gouri Priya Reddy",
-          "character": "Chitrangada",
-          "profilePath": "https://image.tmdb.org/t/p/w185/aLUBrLtig6XjNltUXRQyNXbTCiV.jpg"
-        },
-        {
-          "id": 2133327,
-          "name": "Rahul Vijay",
-          "character": "Vasu",
-          "profilePath": "https://image.tmdb.org/t/p/w185/nXXExiT5Bjgj0cN0Ob0hXTRQLck.jpg"
-        },
-        {
-          "id": 1657814,
-          "name": "Shivathmika",
-          "character": "Priya",
-          "profilePath": "https://image.tmdb.org/t/p/w185/mKkHVX5xAEDxK0kpEn8QjxfOPGh.jpg"
-        },
-        {
-          "id": 1638503,
-          "name": "Satya",
+          "id": 2730241,
+          "name": "Ritwik Bhowmik",
           "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/fWHqfjiqnORU6R2fqwiJnowujdP.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/2U5CnBhjRUR8l4GlOgrpguCdPb1.jpg"
         },
         {
-          "id": 1638514,
-          "name": "Harsha Chemudu",
+          "id": 1139872,
+          "name": "Sharad Kelkar",
           "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/be0atwoQTudy7WaVCNwWbQuxjvG.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/9UWI0fQUW5JRCS4tOb2w4ugmgJ2.jpg"
         },
         {
-          "id": 1430837,
-          "name": "Gundu Sudarshan",
+          "id": 1003953,
+          "name": "Amruta Khanvilkar",
           "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/cuOnqGLUlO3A3bkhilC8B2xTqkC.jpg"
-        },
-        {
-          "id": 2372793,
-          "name": "Rohini Reddy",
-          "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/85ZKckTl36xMSZhmpgapAnvxcl0.jpg"
-        },
-        {
-          "id": 565889,
-          "name": "Ravi Babu",
-          "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/qAz3Rp4t5REIPDPcbrE7Q6x1Nk0.jpg"
-        },
-        {
-          "id": 1060290,
-          "name": "Krishna Bhagavan",
-          "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/xR3Wy7HT98ZhbizA88pKfLx05Bf.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/hm08FXRVZOCAPahC1JMhnrzK5fd.jpg"
         }
       ],
       "platforms": [],
@@ -20963,6 +20733,325 @@
           "name": "Abhiram",
           "character": "Cast",
           "profilePath": "https://image.tmdb.org/t/p/w185/7eIMl2Jwo7EtTWRpL85nGDpmGX3.jpg"
+        }
+      ],
+      "platforms": [],
+      "trailerUrl": null
+    },
+    {
+      "id": 1652778,
+      "title": "Operation Tral",
+      "originalTitle": "Operation Tral",
+      "releaseYear": 2027,
+      "runtimeMinutes": 0,
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "language": "ml",
+      "languageLabel": "Malayalam",
+      "rating": 0,
+      "voteCount": 0,
+      "overview": "No synopsis available.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/aP3ftOfM893CcKXt2Ej0lM8RWO6.jpg",
+      "backdropUrl": null,
+      "ambientColor": "#10b981",
+      "isUpcoming": true,
+      "expectedOttDate": "Upcoming Theatrical",
+      "ottReleaseNote": "Upcoming Theatrical",
+      "cast": [
+        {
+          "id": 591070,
+          "name": "Jayasurya",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/m3M0skefVc1wMJBKW5CMjKt4orJ.jpg"
+        },
+        {
+          "id": 1504436,
+          "name": "Ritika Singh",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/qAheudLsok1DODKvT85EiwayhUZ.jpg"
+        },
+        {
+          "id": 85588,
+          "name": "Murali Sharma",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/8m4L7L9lK4Z2YK4Jg97pMbA0Le5.jpg"
+        },
+        {
+          "id": 586584,
+          "name": "Vinay Rai",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/8xRUq54pt2p6SHc80ezhXnm9nnf.jpg"
+        },
+        {
+          "id": 1715408,
+          "name": "Vikram Kochhar",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/qzwC8ebdicpuoVjfsM3KQSG6J9O.jpg"
+        },
+        {
+          "id": 983799,
+          "name": "Kavya Shetty",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/ks4JxmcA7KP7gk1hUjTjg4reEAX.jpg"
+        },
+        {
+          "id": 111668,
+          "name": "Siddique",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/tMv7QsmYlXAXtP75D3eIxXHpgTv.jpg"
+        },
+        {
+          "id": 584763,
+          "name": "Saikumar",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/shnJkiBgcsnr4sozTZib4MXN1ou.jpg"
+        },
+        {
+          "id": 1657965,
+          "name": "Anson Paul",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/tuuQTQFh4qMY7EOP9rgVlz0Y57y.jpg"
+        },
+        {
+          "id": 1292383,
+          "name": "Manju Pillai",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/8f6ieQcvTM1Mi28SWG2HnXz2a4q.jpg"
+        }
+      ],
+      "platforms": [],
+      "trailerUrl": null
+    },
+    {
+      "id": 1563585,
+      "title": "Purushan",
+      "originalTitle": "புருஷன்",
+      "releaseYear": 2027,
+      "runtimeMinutes": 0,
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "language": "ta",
+      "languageLabel": "Tamil",
+      "rating": 0,
+      "voteCount": 0,
+      "overview": "No synopsis available.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/px4pGQJvD67ZEUAyp9xxxkVGFkQ.jpg",
+      "backdropUrl": null,
+      "ambientColor": "#ef4444",
+      "isUpcoming": true,
+      "expectedOttDate": "Upcoming Theatrical",
+      "ottReleaseNote": "Upcoming Theatrical",
+      "cast": [
+        {
+          "id": 559892,
+          "name": "Vishal Krishna",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/39NsHSvIygBnkUpAB4Wx3A9g4GF.jpg"
+        },
+        {
+          "id": 85721,
+          "name": "Tamannaah Bhatia",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/t4WYoKiFAyO1Rhjv7O03EKmJHp4.jpg"
+        },
+        {
+          "id": 35779,
+          "name": "Boman Irani",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/5J7GiiNar9bg9rGYeA2L30JXE2W.jpg"
+        },
+        {
+          "id": 1540764,
+          "name": "Yogi Babu",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/4UMOPd8NqGfKp19VQHsnIzlSRUl.jpg"
+        },
+        {
+          "id": 565865,
+          "name": "VTV Ganesh",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/5JomvpPx6PrExYcZAbHM1MoHjoZ.jpg"
+        },
+        {
+          "id": 1942766,
+          "name": "Vichu Vishwanath",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/atZNfghdTOlAOux44UZWnoeV5xf.jpg"
+        },
+        {
+          "id": 1289211,
+          "name": "Ajay Ghosh",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/bvexSjSRhZM8ke753Sq1oZf5pxY.jpg"
+        },
+        {
+          "id": 113808,
+          "name": "Navdeep",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/zwkvWrtFNxflU3eQrX7xwXZEoZk.jpg"
+        }
+      ],
+      "platforms": [],
+      "trailerUrl": null
+    },
+    {
+      "id": 1884062,
+      "title": "Sathya Son of Harishchandra",
+      "originalTitle": "ಸತ್ಯ Son of ಹರಿಶ್ಚಂದ್ರ",
+      "releaseYear": 2027,
+      "runtimeMinutes": 0,
+      "genres": [
+        "Family",
+        "Drama"
+      ],
+      "language": "kn",
+      "languageLabel": "Kannada",
+      "rating": 0,
+      "voteCount": 0,
+      "overview": "One lie leads to another as a man finds himself caught between courtroom trouble, family expectations and comic complications, where every attempt to cover the truth only makes the situation harder to escape.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/tRPj99lgNuVt8jQHz1Y2UZs1swe.jpg",
+      "backdropUrl": null,
+      "ambientColor": "#0284c7",
+      "isUpcoming": true,
+      "expectedOttDate": "Upcoming Theatrical",
+      "ottReleaseNote": "Upcoming Theatrical",
+      "cast": [
+        {
+          "id": 146148,
+          "name": "Sai Kumar",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/Xq5VNf8rPgQF0tuQLjl5YwHPoc.jpg"
+        },
+        {
+          "id": 4945688,
+          "name": "Swathi Gurudutt",
+          "character": "Cast",
+          "profilePath": null
+        },
+        {
+          "id": 1497111,
+          "name": "Nirup Bhandari",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/poITrL3x0EzzjpYHOAAJE72MsD6.jpg"
+        },
+        {
+          "id": 3670542,
+          "name": "Ankita Amar",
+          "character": "Cast",
+          "profilePath": null
+        },
+        {
+          "id": 6747504,
+          "name": "Rushank Nirmal",
+          "character": "Cast",
+          "profilePath": null
+        },
+        {
+          "id": 4440069,
+          "name": "Chethan Durga",
+          "character": "Cast",
+          "profilePath": null
+        },
+        {
+          "id": 2878730,
+          "name": "MK Mata",
+          "character": "Cast",
+          "profilePath": null
+        },
+        {
+          "id": 2582710,
+          "name": "Brinda Acharya",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/33h5IiQ70kkjRIDwT9kAGC2Tg0E.jpg"
+        }
+      ],
+      "platforms": [],
+      "trailerUrl": "https://www.youtube.com/watch?v=oxiGn2BIX4U"
+    },
+    {
+      "id": 1569041,
+      "title": "Padayaatra",
+      "originalTitle": "പദയാത്ര",
+      "releaseYear": 2027,
+      "runtimeMinutes": 114,
+      "genres": [
+        "Drama"
+      ],
+      "language": "ml",
+      "languageLabel": "Malayalam",
+      "rating": 0,
+      "voteCount": 0,
+      "overview": "It is the story of an individual's experiments with truth - a doctor who wants to live an ethical life in his profession and also as a human being. Dr Devadas comes from a poor family. His widowed mother had to put up with a lot of struggles to educate him and make him a doctor. True to his humble beginnings and struggles in life.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/AgFM1BxXqTDMD453y9w7A9w8ZZz.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/oZF81cFqfmJ9BmssRlKGYuDtvHk.jpg",
+      "ambientColor": "#10b981",
+      "isUpcoming": true,
+      "expectedOttDate": "Upcoming Theatrical",
+      "ottReleaseNote": "Upcoming Theatrical",
+      "cast": [
+        {
+          "id": 124111,
+          "name": "Mammootty",
+          "character": "Dr. Devadas",
+          "profilePath": "https://image.tmdb.org/t/p/w185/c5ewp9XtDIOwK5QWhwA7TD0GzqO.jpg"
+        },
+        {
+          "id": 1061913,
+          "name": "Indrans",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/vs5Acy2hJ4dWoM3xRGdnFKdVXzw.jpg"
+        },
+        {
+          "id": 1863214,
+          "name": "Grace Antony",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/1U4oORhpX4gQnjooOBVfwsyVW9g.jpg"
+        },
+        {
+          "id": 4749685,
+          "name": "Sreeshma Chandran",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/1EgVxjNpd7wN8xU1vHdQzmVcAU0.jpg"
+        },
+        {
+          "id": 591079,
+          "name": "Zeenath",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/Am3r7m1j6wbYxUzWl7u8qEvYC1T.jpg"
+        },
+        {
+          "id": 1574335,
+          "name": "Alencier Ley Lopez",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/gWammRTzSJiyK9TROHWkoM9AqzS.jpg"
+        },
+        {
+          "id": 1199055,
+          "name": "Janardhanan",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/aZB2VxD5iyugCnzCPyQbMOrzRls.jpg"
+        },
+        {
+          "id": 1551198,
+          "name": "Santhosh Keezhattoor",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/fl39fT0fSTeLCaJAsbybXgHMVUw.jpg"
+        },
+        {
+          "id": 2984923,
+          "name": "Adam Ayub",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/cFZwBTvT3v2zVlJBZRD2puL6QAg.jpg"
+        },
+        {
+          "id": 1391945,
+          "name": "Nandu",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/db5fTGCBP9hlUjqz2sPldT3jNZL.jpg"
         }
       ],
       "platforms": [],
