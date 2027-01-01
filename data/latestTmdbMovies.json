@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-31T23:13:42.838Z",
+  "syncedAt": "2027-01-01T05:38:55.109Z",
   "region": "IN",
   "count": 243,
   "movies": [
@@ -3568,7 +3568,7 @@
           "id": 2015323,
           "name": "Ashika Ranganath",
           "character": "Faiza",
-          "profilePath": "https://image.tmdb.org/t/p/w185/eZrmfpxV1KCcKPiX6zWCyJLpaOc.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/yhmewtj8vpvPhwWPFRCz3k8G9Ks.jpg"
         },
         {
           "id": 1649677,
@@ -4517,6 +4517,98 @@
       "trailerUrl": "https://www.youtube.com/watch?v=Gw5_UTgjVgY"
     },
     {
+      "id": 277432,
+      "title": "Happy New Year",
+      "originalTitle": "Happy New Year",
+      "releaseYear": 2014,
+      "runtimeMinutes": 180,
+      "genres": [
+        "Crime",
+        "Action",
+        "Comedy"
+      ],
+      "language": "hi",
+      "languageLabel": "Hindi",
+      "rating": 6.1,
+      "voteCount": 318,
+      "overview": "Six would-be thieves enter a prestigious dance competition as a cover for their larger goal of pulling off a major heist.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/5kv0trpR00030JmZbLnLMBKIrtD.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/k3OfhFR2ej3RC4Ec5xOjVJz9Hta.jpg",
+      "ambientColor": "#e11d48",
+      "isUpcoming": false,
+      "ottReleaseNote": "New on Netflix",
+      "cast": [
+        {
+          "id": 35742,
+          "name": "Shah Rukh Khan",
+          "character": "Charlie",
+          "profilePath": "https://image.tmdb.org/t/p/w185/tKeQhSyXyzlzxNtxFq24iIvzXrC.jpg"
+        },
+        {
+          "id": 53975,
+          "name": "Deepika Padukone",
+          "character": "Mohini",
+          "profilePath": "https://image.tmdb.org/t/p/w185/rzvvBQ0r6oiqDdzcsdTRB7jN4Rx.jpg"
+        },
+        {
+          "id": 35793,
+          "name": "Abhishek Bachchan",
+          "character": "Nandu Bhide",
+          "profilePath": "https://image.tmdb.org/t/p/w185/o2hWC004VnRyGLOgg8OjiP1Ch5A.jpg"
+        },
+        {
+          "id": 95750,
+          "name": "Sonu Sood",
+          "character": "Jag",
+          "profilePath": "https://image.tmdb.org/t/p/w185/rkgASPKqB0PGYfTkfjFOL6fb1RL.jpg"
+        },
+        {
+          "id": 35779,
+          "name": "Boman Irani",
+          "character": "Tammy Irani",
+          "profilePath": "https://image.tmdb.org/t/p/w185/5J7GiiNar9bg9rGYeA2L30JXE2W.jpg"
+        },
+        {
+          "id": 1386199,
+          "name": "Vivaan Shah",
+          "character": "Rohan",
+          "profilePath": "https://image.tmdb.org/t/p/w185/irI6L7HbaLPuw9U6FwmITlcnCu.jpg"
+        },
+        {
+          "id": 86014,
+          "name": "Jackie Shroff",
+          "character": "Charan Groover",
+          "profilePath": "https://image.tmdb.org/t/p/w185/1UNJypgEyuihUW2avLLVYj76jie.jpg"
+        },
+        {
+          "id": 6217,
+          "name": "Anupam Kher",
+          "character": "Manohar Sharma",
+          "profilePath": "https://image.tmdb.org/t/p/w185/kgU5Ap1Kf9RnicB5DMcXEZqed2f.jpg"
+        },
+        {
+          "id": 944609,
+          "name": "Daisy Irani",
+          "character": "Tammy's Mother",
+          "profilePath": "https://image.tmdb.org/t/p/w185/vX1n4fhfU19GooP6PhpnUyT71SL.jpg"
+        },
+        {
+          "id": 231596,
+          "name": "Sarah-Jane Dias",
+          "character": "Laila",
+          "profilePath": "https://image.tmdb.org/t/p/w185/q3LZpS8iZWkZNa5EnKeoA9ZBapc.jpg"
+        }
+      ],
+      "platforms": [
+        {
+          "key": "netflix",
+          "name": "Netflix",
+          "deepLinkUrl": "https://www.netflix.com/search?q=Happy%20New%20Year"
+        }
+      ],
+      "trailerUrl": "https://www.youtube.com/watch?v=SrJhqxYRJBU"
+    },
+    {
       "id": 19404,
       "title": "Dilwale Dulhania Le Jayenge",
       "originalTitle": "दिलवाले दुल्हनिया ले जायेंगे",
@@ -5153,98 +5245,6 @@
           "key": "netflix",
           "name": "Netflix",
           "deepLinkUrl": "https://www.netflix.com/search?q=Animal"
-        }
-      ],
-      "trailerUrl": null
-    },
-    {
-      "id": 1378537,
-      "title": "Mirzapur: The Movie",
-      "originalTitle": "मिर्ज़ापुर: द मूवी",
-      "releaseYear": 2026,
-      "runtimeMinutes": 197,
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "language": "hi",
-      "languageLabel": "Hindi",
-      "rating": 7.2,
-      "voteCount": 43,
-      "overview": "Akhandanand Tripathi sits on the throne of Mirzapur. Munna Tripathi is heir apparent. Rati Shankar Shukla is the rival from Jaunpur. And, Guddu and Bablu are the two brothers who came like a tornado and changed things irreversibly. And now comes a new claimant in town. Babban Babua, from the desert of Jaisalmer. A ruthless man who is power hungry.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/tCyTNhOv8NB1iK3U95spJdCaQED.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/nTkQBI8ldvPByIkxsemGxtKlr8E.jpg",
-      "ambientColor": "#e11d48",
-      "isUpcoming": false,
-      "ottReleaseNote": "New on Amazon Prime Video",
-      "cast": [
-        {
-          "id": 1179460,
-          "name": "Pankaj Tripathi",
-          "character": "Akhandanand 'Kaleen' Tripathi",
-          "profilePath": "https://image.tmdb.org/t/p/w185/429hnZC7O6GEDs7DWHdYMI27h8I.jpg"
-        },
-        {
-          "id": 492791,
-          "name": "Ali Fazal",
-          "character": "Govind 'Guddu' Pandit",
-          "profilePath": "https://image.tmdb.org/t/p/w185/lLDmx3RDuMXObASvdFXeUh1GOgd.jpg"
-        },
-        {
-          "id": 1158934,
-          "name": "Divyendu Sharma",
-          "character": "Phoolchand 'Munna' Tripathi",
-          "profilePath": "https://image.tmdb.org/t/p/w185/rGlCCQtOBiNJULfB5w0FXgPPKw0.jpg"
-        },
-        {
-          "id": 1485519,
-          "name": "Jitendra Kumar",
-          "character": "Vinay 'Bablu' Pandit",
-          "profilePath": "https://image.tmdb.org/t/p/w185/562Mucw9YaDHUlFBqK5aot3H2lJ.jpg"
-        },
-        {
-          "id": 85882,
-          "name": "Ravi Kishan",
-          "character": "Babban Babua",
-          "profilePath": "https://image.tmdb.org/t/p/w185/rkUTRk0tuA98RepP9jhgcCbhHqy.jpg"
-        },
-        {
-          "id": 86243,
-          "name": "Rasika Dugal",
-          "character": "Beena Tripathi",
-          "profilePath": "https://image.tmdb.org/t/p/w185/hDLEHqYoIY6ZGrbmlsUJpwn9nl3.jpg"
-        },
-        {
-          "id": 3583080,
-          "name": "Mohit Malik",
-          "character": "Birju Lohar",
-          "profilePath": "https://image.tmdb.org/t/p/w185/kzjU6RtL3S0HtvIE0VUhvLzSZDu.jpg"
-        },
-        {
-          "id": 1246564,
-          "name": "Sheeba Chaddha",
-          "character": "Vasudha Pandit",
-          "profilePath": "https://image.tmdb.org/t/p/w185/yWBQeR47GmnGJn33w4c8QzakkSh.jpg"
-        },
-        {
-          "id": 1708061,
-          "name": "Abhishek Banerjee",
-          "character": "'Compounder' Subodh",
-          "profilePath": "https://image.tmdb.org/t/p/w185/cfyRkFBFfodBbNKbsTc8eG9YtVj.jpg"
-        },
-        {
-          "id": 2176508,
-          "name": "Shriya Pilgaonkar",
-          "character": "Swaragini 'Sweety' Gupta",
-          "profilePath": "https://image.tmdb.org/t/p/w185/XhfCTuNJHkH1irx1cWE1gVVrn9.jpg"
-        }
-      ],
-      "platforms": [
-        {
-          "key": "prime",
-          "name": "Amazon Prime Video",
-          "deepLinkUrl": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Mirzapur%3A%20The%20Movie"
         }
       ],
       "trailerUrl": null
@@ -6081,7 +6081,7 @@
       "language": "te",
       "languageLabel": "Telugu",
       "rating": 8.2,
-      "voteCount": 18,
+      "voteCount": 19,
       "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
@@ -8069,7 +8069,7 @@
       "language": "kn",
       "languageLabel": "Kannada",
       "rating": 7.5,
-      "voteCount": 326,
+      "voteCount": 327,
       "overview": "A period drama set in the 1970s, KGF follows the story of a fierce rebel who rises against the brutal oppression in Kolar Gold Fields and becomes the symbol of hope to legions of downtrodden people.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/yTbs8g4S9PArro4XcIYfTuMbaVu.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/itGgI9EcHQIuGGcYzcSLADrfO8j.jpg",
@@ -13794,7 +13794,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.4,
-      "voteCount": 8024,
+      "voteCount": 8037,
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
@@ -13824,7 +13824,7 @@
           "id": 505710,
           "name": "Zendaya",
           "character": "MJ",
-          "profilePath": "https://image.tmdb.org/t/p/w185/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/3WdOloHpjtjL96uVOhFRRCcYSwq.jpg"
         },
         {
           "id": 1649152,
@@ -13836,7 +13836,7 @@
           "id": 19498,
           "name": "Jon Bernthal",
           "character": "Frank Castle / Punisher",
-          "profilePath": "https://image.tmdb.org/t/p/w185/iair2HP4SDBVYNL0YOniyIq4UsZ.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/zvFCCVhUYPXZm3od5scDjcNXNGV.jpg"
         },
         {
           "id": 103,
@@ -13884,8 +13884,8 @@
       ],
       "language": "en",
       "languageLabel": "English",
-      "rating": 7.2,
-      "voteCount": 559,
+      "rating": 7.3,
+      "voteCount": 574,
       "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
@@ -13976,7 +13976,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.1,
-      "voteCount": 9575,
+      "voteCount": 9580,
       "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
@@ -14067,7 +14067,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.9,
-      "voteCount": 30982,
+      "voteCount": 30990,
       "overview": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
@@ -14158,7 +14158,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.5,
-      "voteCount": 13572,
+      "voteCount": 13577,
       "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
@@ -14250,7 +14250,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.8,
-      "voteCount": 571,
+      "voteCount": 574,
       "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
@@ -14342,7 +14342,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.6,
-      "voteCount": 9560,
+      "voteCount": 9567,
       "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
@@ -14433,7 +14433,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.8,
-      "voteCount": 16572,
+      "voteCount": 16578,
       "overview": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
@@ -14529,7 +14529,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 4,
-      "voteCount": 1271,
+      "voteCount": 1272,
       "overview": "Will Radford is a top analyst for Homeland Security who tracks potential threats through a mass surveillance program, until one day an attack by an unknown entity leads him to question whether the government is hiding something from him... and from the rest of the world.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/yvirUYrva23IudARHn3mMGVxWqM.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
@@ -14620,7 +14620,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.1,
-      "voteCount": 7217,
+      "voteCount": 7223,
       "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
@@ -14814,7 +14814,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.2,
-      "voteCount": 33834,
+      "voteCount": 33838,
       "overview": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
@@ -14906,7 +14906,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8,
-      "voteCount": 13305,
+      "voteCount": 13311,
       "overview": "The story of J. Robert Oppenheimer's role in the development of the atomic bomb during World War II.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
@@ -14998,7 +14998,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.4,
-      "voteCount": 41225,
+      "voteCount": 41231,
       "overview": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: \"inception\", the implantation of another person's idea into a target's subconscious.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
@@ -15100,7 +15100,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.7,
-      "voteCount": 29599,
+      "voteCount": 29601,
       "overview": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
@@ -15725,7 +15725,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 6.3,
-      "voteCount": 321,
+      "voteCount": 324,
       "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
@@ -16055,7 +16055,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 6,
-      "voteCount": 171,
+      "voteCount": 172,
       "overview": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
@@ -16349,7 +16349,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 6.4,
-      "voteCount": 608,
+      "voteCount": 609,
       "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
@@ -16441,9 +16441,9 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 6.5,
-      "voteCount": 1740,
+      "voteCount": 1758,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
       "ambientColor": "#f97316",
       "isUpcoming": true,
@@ -16528,7 +16528,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.4,
-      "voteCount": 1111,
+      "voteCount": 1115,
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
@@ -16547,7 +16547,7 @@
           "id": 505710,
           "name": "Zendaya",
           "character": "Chani",
-          "profilePath": "https://image.tmdb.org/t/p/w185/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/3WdOloHpjtjL96uVOhFRRCcYSwq.jpg"
         },
         {
           "id": 117642,
@@ -16571,7 +16571,7 @@
           "id": 11288,
           "name": "Robert Pattinson",
           "character": "Scytale",
-          "profilePath": "https://image.tmdb.org/t/p/w185/7Pwv88EavVweexUpIfukHAglOSh.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/5lPXPfLQScbxCUIlUvFOJ6QWgeI.jpg"
         },
         {
           "id": 1406066,
@@ -16615,7 +16615,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 6.9,
-      "voteCount": 148,
+      "voteCount": 156,
       "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/a8xudyesPoFALJ7l56MY27MJivu.jpg",
@@ -16790,8 +16790,8 @@
       "rating": 9.5,
       "voteCount": 15,
       "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/3ltwyyeJIOW5TLSONFis2e7756F.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/e6IUTN7wH8CyrChYNpSzmHy8lZR.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/fXf4b9SjouZN3g3IQB4D6teh8Z8.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/dYOUO3U0FceoustBSSWGEwT8P4w.jpg",
       "ambientColor": "#ef4444",
       "isUpcoming": true,
       "expectedOttDate": "In Theatres • OTT Soon",
@@ -16874,7 +16874,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 6.8,
-      "voteCount": 243,
+      "voteCount": 246,
       "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/3WtMvpa21veH78hTvXATpuyA2N.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
@@ -16945,7 +16945,7 @@
         }
       ],
       "platforms": [],
-      "trailerUrl": "https://www.youtube.com/watch?v=lfbEM2gKzGE"
+      "trailerUrl": "https://www.youtube.com/watch?v=EkGwIxKi95E"
     },
     {
       "id": 1765072,
@@ -16959,7 +16959,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.3,
-      "voteCount": 706,
+      "voteCount": 709,
       "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
@@ -17045,7 +17045,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.6,
-      "voteCount": 189,
+      "voteCount": 190,
       "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
@@ -17132,7 +17132,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7,
-      "voteCount": 232,
+      "voteCount": 235,
       "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
@@ -17429,13 +17429,13 @@
         {
           "id": 82733,
           "name": "Mukesh",
-          "character": "Vijayan Panicker",
+          "character": "Vijayan Panikker",
           "profilePath": "https://image.tmdb.org/t/p/w185/pr71Cnvv2ouNKGDRmfPoMnSgWlh.jpg"
         },
         {
           "id": 1292383,
           "name": "Manju Pillai",
-          "character": "Geetha Vijayan Panikar",
+          "character": "Geetha Vijayan Panikkar",
           "profilePath": "https://image.tmdb.org/t/p/w185/8f6ieQcvTM1Mi28SWG2HnXz2a4q.jpg"
         },
         {
@@ -17447,7 +17447,7 @@
         {
           "id": 2071307,
           "name": "Bhama Arun",
-          "character": "Gargi",
+          "character": "Gargi Panikker",
           "profilePath": "https://image.tmdb.org/t/p/w185/tFtpSXaRTddnRDAnQonDjVOIeDX.jpg"
         },
         {
@@ -17969,7 +17969,7 @@
       "rating": 0,
       "voteCount": 0,
       "overview": "An ancient virus sparks a zombie outbreak in the village of Kadiyur, pushing everyday locals including Kathir and Amirtha into chaotic survival.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/mgCiVla1zKYB7AUuBF0vZOtdNkc.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/66bVBd2XqsrYyuwdFnpIVDKMaT5.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/rs5htsauP2Ht274fKOiaIqITJuu.jpg",
       "ambientColor": "#ef4444",
       "isUpcoming": true,
@@ -19347,8 +19347,8 @@
       ],
       "language": "en",
       "languageLabel": "English",
-      "rating": 6.6,
-      "voteCount": 18,
+      "rating": 6.8,
+      "voteCount": 20,
       "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
@@ -19434,8 +19434,8 @@
       ],
       "language": "en",
       "languageLabel": "English",
-      "rating": 7.3,
-      "voteCount": 42,
+      "rating": 7.4,
+      "voteCount": 45,
       "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show's domineering director.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
