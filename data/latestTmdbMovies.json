@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2027-01-01T23:17:59.081Z",
+  "syncedAt": "2027-01-02T05:01:36.768Z",
   "region": "IN",
-  "count": 246,
+  "count": 245,
   "movies": [
     {
       "id": 1179380,
@@ -1855,8 +1855,8 @@
       ],
       "language": "ta",
       "languageLabel": "Tamil",
-      "rating": 7.9,
-      "voteCount": 57,
+      "rating": 7.8,
+      "voteCount": 58,
       "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/1vjVJKpdT6gha7cpkmDJODpk8mU.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
@@ -4148,97 +4148,6 @@
       "trailerUrl": "https://www.youtube.com/watch?v=CN0lNff-zm0"
     },
     {
-      "id": 1395907,
-      "title": "Adhure Hum Adhure Tum",
-      "originalTitle": "अधूरे हम अधूरे तुम",
-      "releaseYear": 2026,
-      "runtimeMinutes": 119,
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "language": "hi",
-      "languageLabel": "Hindi",
-      "rating": 8.7,
-      "voteCount": 3,
-      "overview": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/5pjw3oUhvXzcAxeDPkWz7q84Kgi.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/rfe521QoAHqZteElMuI0PSOQEIb.jpg",
-      "ambientColor": "#e11d48",
-      "isUpcoming": false,
-      "ottReleaseNote": "New on Netflix",
-      "cast": [
-        {
-          "id": 85063,
-          "name": "Imran Khan",
-          "character": "Raghav Dhawan",
-          "profilePath": "https://image.tmdb.org/t/p/w185/1LAZWVBxzB3L5vKfwAeTSYaqSox.jpg"
-        },
-        {
-          "id": 1434137,
-          "name": "Bhumi Pednekar",
-          "character": "Rhea Saldania",
-          "profilePath": "https://image.tmdb.org/t/p/w185/bdTjdiCRdnQJOUFoLcAsZKhcb64.jpg"
-        },
-        {
-          "id": 2555038,
-          "name": "Gurfateh Pirzada",
-          "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/gfeOmcTUCPoAJytEjxo5SvkKObb.jpg"
-        },
-        {
-          "id": 130588,
-          "name": "Cyrus Sahukar",
-          "character": "HD",
-          "profilePath": "https://image.tmdb.org/t/p/w185/pbWpYLBK6xlG4OkHXPTJGHFn36f.jpg"
-        },
-        {
-          "id": 1674915,
-          "name": "Preeti Mamgain",
-          "character": "Nani",
-          "profilePath": null
-        },
-        {
-          "id": 96328,
-          "name": "Gauahar Khan",
-          "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/95PB71HAHg8sVXA6aPzVqAURKkl.jpg"
-        },
-        {
-          "id": 87358,
-          "name": "Genelia D'Souza Deshmukh",
-          "character": "Aditi (Cameo)",
-          "profilePath": "https://image.tmdb.org/t/p/w185/q4g6maGv227VuxGQdtNfyJ1SKXR.jpg"
-        },
-        {
-          "id": 5295394,
-          "name": "Shaesha Madan",
-          "character": "Lara",
-          "profilePath": null
-        },
-        {
-          "id": 969597,
-          "name": "Kavin Dave",
-          "character": "Bhalla",
-          "profilePath": "https://image.tmdb.org/t/p/w185/ktPIGYlclbFUuwLDmtQqXLd0UD.jpg"
-        },
-        {
-          "id": 2335733,
-          "name": "Trupti Khamkar",
-          "character": "Court Counsellor",
-          "profilePath": "https://image.tmdb.org/t/p/w185/epbldV67JyiI83bR3dwYkQKMHbA.jpg"
-        }
-      ],
-      "platforms": [
-        {
-          "key": "netflix",
-          "name": "Netflix",
-          "deepLinkUrl": "https://www.netflix.com/search?q=Adhure%20Hum%20Adhure%20Tum"
-        }
-      ],
-      "trailerUrl": "https://www.youtube.com/watch?v=M2wxzsMf7Fw"
-    },
-    {
       "id": 1582770,
       "title": "Dhurandhar: The Revenge",
       "originalTitle": "धुरंधर: द रिवेंज",
@@ -4336,6 +4245,96 @@
       "trailerUrl": null
     },
     {
+      "id": 1202167,
+      "title": "Nakhrewaalii",
+      "originalTitle": "नखरेवाली",
+      "releaseYear": 2026,
+      "runtimeMinutes": 129,
+      "genres": [
+        "Romance"
+      ],
+      "language": "hi",
+      "languageLabel": "Hindi",
+      "rating": 4,
+      "voteCount": 1,
+      "overview": "Sumit Mishra cross-dresses as a woman to win over his love interest, Paridhi.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/oC8kSyOdioegcXl8OfcG6uctyK2.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/q8ZjNnXhyDffGFrDYfxxtL1rdUB.jpg",
+      "ambientColor": "#e11d48",
+      "isUpcoming": false,
+      "ottReleaseNote": "New on Netflix",
+      "cast": [
+        {
+          "id": 4363833,
+          "name": "Ansh Duggal",
+          "character": "Sumit Mishra",
+          "profilePath": "https://image.tmdb.org/t/p/w185/2myp9QPNBKexoUqcrqKdkvrmmRL.jpg"
+        },
+        {
+          "id": 3261854,
+          "name": "Pragati Srivastava",
+          "character": "Paridhi",
+          "profilePath": "https://image.tmdb.org/t/p/w185/l2rB4eKAP8MWDpegRvAu0ubUeH1.jpg"
+        },
+        {
+          "id": 3569136,
+          "name": "Akash Makhija",
+          "character": "Jhaadi",
+          "profilePath": "https://image.tmdb.org/t/p/w185/92vbMxDyHKy4dn4h0mWLYwMASVu.jpg"
+        },
+        {
+          "id": 1326935,
+          "name": "Gopal Datt",
+          "character": "Batuk",
+          "profilePath": null
+        },
+        {
+          "id": 1179628,
+          "name": "Kumud Mishra",
+          "character": "Rai Saab",
+          "profilePath": "https://image.tmdb.org/t/p/w185/pM4eD7eIEPk2Lx0c5C1K201qnp6.jpg"
+        },
+        {
+          "id": 6589299,
+          "name": "Aayush Verma",
+          "character": "Mihika",
+          "profilePath": null
+        },
+        {
+          "id": 6589300,
+          "name": "Kajol Bhadana",
+          "character": "Seema",
+          "profilePath": null
+        },
+        {
+          "id": 5649215,
+          "name": "Rishi Raj Bhasin",
+          "character": "Sardar",
+          "profilePath": null
+        },
+        {
+          "id": 1835082,
+          "name": "Kanupriya Pandit",
+          "character": "Rekha",
+          "profilePath": null
+        },
+        {
+          "id": 4083694,
+          "name": "Rana Rudra Pratap Singh",
+          "character": "Sushil Tiwari",
+          "profilePath": null
+        }
+      ],
+      "platforms": [
+        {
+          "key": "netflix",
+          "name": "Netflix",
+          "deepLinkUrl": "https://www.netflix.com/search?q=Nakhrewaalii"
+        }
+      ],
+      "trailerUrl": "https://www.youtube.com/watch?v=Gw5_UTgjVgY"
+    },
+    {
       "id": 1269325,
       "title": "Drishyam: The Conclusion",
       "originalTitle": "दृश्यम: आखिरी हिस्सा",
@@ -4428,94 +4427,95 @@
       "trailerUrl": "https://www.youtube.com/watch?v=MFQFxsDWbA8"
     },
     {
-      "id": 1202167,
-      "title": "Nakhrewaalii",
-      "originalTitle": "नखरेवाली",
+      "id": 1395907,
+      "title": "Adhure Hum Adhure Tum",
+      "originalTitle": "अधूरे हम अधूरे तुम",
       "releaseYear": 2026,
-      "runtimeMinutes": 129,
+      "runtimeMinutes": 119,
       "genres": [
+        "Comedy",
         "Romance"
       ],
       "language": "hi",
       "languageLabel": "Hindi",
-      "rating": 4,
-      "voteCount": 1,
-      "overview": "Sumit Mishra cross-dresses as a woman to win over his love interest, Paridhi.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/oC8kSyOdioegcXl8OfcG6uctyK2.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/q8ZjNnXhyDffGFrDYfxxtL1rdUB.jpg",
+      "rating": 8.7,
+      "voteCount": 3,
+      "overview": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/5pjw3oUhvXzcAxeDPkWz7q84Kgi.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/rfe521QoAHqZteElMuI0PSOQEIb.jpg",
       "ambientColor": "#e11d48",
       "isUpcoming": false,
       "ottReleaseNote": "New on Netflix",
       "cast": [
         {
-          "id": 4363833,
-          "name": "Ansh Duggal",
-          "character": "Sumit Mishra",
-          "profilePath": "https://image.tmdb.org/t/p/w185/2myp9QPNBKexoUqcrqKdkvrmmRL.jpg"
+          "id": 85063,
+          "name": "Imran Khan",
+          "character": "Raghav Dhawan",
+          "profilePath": "https://image.tmdb.org/t/p/w185/1LAZWVBxzB3L5vKfwAeTSYaqSox.jpg"
         },
         {
-          "id": 3261854,
-          "name": "Pragati Srivastava",
-          "character": "Paridhi",
-          "profilePath": "https://image.tmdb.org/t/p/w185/l2rB4eKAP8MWDpegRvAu0ubUeH1.jpg"
+          "id": 1434137,
+          "name": "Bhumi Pednekar",
+          "character": "Rhea Saldania",
+          "profilePath": "https://image.tmdb.org/t/p/w185/bdTjdiCRdnQJOUFoLcAsZKhcb64.jpg"
         },
         {
-          "id": 3569136,
-          "name": "Akash Makhija",
-          "character": "Jhaadi",
-          "profilePath": "https://image.tmdb.org/t/p/w185/92vbMxDyHKy4dn4h0mWLYwMASVu.jpg"
+          "id": 2555038,
+          "name": "Gurfateh Pirzada",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/gfeOmcTUCPoAJytEjxo5SvkKObb.jpg"
         },
         {
-          "id": 1326935,
-          "name": "Gopal Datt",
-          "character": "Batuk",
+          "id": 130588,
+          "name": "Cyrus Sahukar",
+          "character": "HD",
+          "profilePath": "https://image.tmdb.org/t/p/w185/pbWpYLBK6xlG4OkHXPTJGHFn36f.jpg"
+        },
+        {
+          "id": 1674915,
+          "name": "Preeti Mamgain",
+          "character": "Nani",
           "profilePath": null
         },
         {
-          "id": 1179628,
-          "name": "Kumud Mishra",
-          "character": "Rai Saab",
-          "profilePath": "https://image.tmdb.org/t/p/w185/pM4eD7eIEPk2Lx0c5C1K201qnp6.jpg"
+          "id": 96328,
+          "name": "Gauahar Khan",
+          "character": "Cast",
+          "profilePath": "https://image.tmdb.org/t/p/w185/95PB71HAHg8sVXA6aPzVqAURKkl.jpg"
         },
         {
-          "id": 6589299,
-          "name": "Aayush Verma",
-          "character": "Mihika",
+          "id": 87358,
+          "name": "Genelia D'Souza Deshmukh",
+          "character": "Aditi (Cameo)",
+          "profilePath": "https://image.tmdb.org/t/p/w185/q4g6maGv227VuxGQdtNfyJ1SKXR.jpg"
+        },
+        {
+          "id": 5295394,
+          "name": "Shaesha Madan",
+          "character": "Lara",
           "profilePath": null
         },
         {
-          "id": 6589300,
-          "name": "Kajol Bhadana",
-          "character": "Seema",
-          "profilePath": null
+          "id": 969597,
+          "name": "Kavin Dave",
+          "character": "Bhalla",
+          "profilePath": "https://image.tmdb.org/t/p/w185/ktPIGYlclbFUuwLDmtQqXLd0UD.jpg"
         },
         {
-          "id": 5649215,
-          "name": "Rishi Raj Bhasin",
-          "character": "Sardar",
-          "profilePath": null
-        },
-        {
-          "id": 1835082,
-          "name": "Kanupriya Pandit",
-          "character": "Rekha",
-          "profilePath": null
-        },
-        {
-          "id": 4083694,
-          "name": "Rana Rudra Pratap Singh",
-          "character": "Sushil Tiwari",
-          "profilePath": null
+          "id": 2335733,
+          "name": "Trupti Khamkar",
+          "character": "Court Counsellor",
+          "profilePath": "https://image.tmdb.org/t/p/w185/epbldV67JyiI83bR3dwYkQKMHbA.jpg"
         }
       ],
       "platforms": [
         {
           "key": "netflix",
           "name": "Netflix",
-          "deepLinkUrl": "https://www.netflix.com/search?q=Nakhrewaalii"
+          "deepLinkUrl": "https://www.netflix.com/search?q=Adhure%20Hum%20Adhure%20Tum"
         }
       ],
-      "trailerUrl": "https://www.youtube.com/watch?v=Gw5_UTgjVgY"
+      "trailerUrl": "https://www.youtube.com/watch?v=M2wxzsMf7Fw"
     },
     {
       "id": 277432,
@@ -4610,6 +4610,97 @@
       "trailerUrl": "https://www.youtube.com/watch?v=SrJhqxYRJBU"
     },
     {
+      "id": 1375156,
+      "title": "Udta Teer",
+      "originalTitle": "उड़ता तीर",
+      "releaseYear": 2026,
+      "runtimeMinutes": 137,
+      "genres": [
+        "Comedy",
+        "Action"
+      ],
+      "language": "hi",
+      "languageLabel": "Hindi",
+      "rating": 5.8,
+      "voteCount": 15,
+      "overview": "An amnesiac Pakistani spy wakes up believing he is a patriotic Indian counter-terrorism officer.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/kh8Fh3Dj77L3O0LHZeBrisH8jKv.jpg",
+      "ambientColor": "#e11d48",
+      "isUpcoming": false,
+      "ottReleaseNote": "New on Netflix",
+      "cast": [
+        {
+          "id": 1033157,
+          "name": "Ayushmann Khurrana",
+          "character": "Vikrant Thapar / Bilal Ahmad",
+          "profilePath": "https://image.tmdb.org/t/p/w185/qbdclvnDkJxPX7OQqmMY7w9ekBP.jpg"
+        },
+        {
+          "id": 1848952,
+          "name": "Sara Ali Khan",
+          "character": "Yamini",
+          "profilePath": "https://image.tmdb.org/t/p/w185/nRtF9kNgIt9q52jy89cyZBimUPs.jpg"
+        },
+        {
+          "id": 86212,
+          "name": "Rahul Bose",
+          "character": "M D Burman",
+          "profilePath": "https://image.tmdb.org/t/p/w185/6T0xhsganOB8SI48HCGd99XKj9l.jpg"
+        },
+        {
+          "id": 1245856,
+          "name": "Supriya Pilgaonkar",
+          "character": "Maa",
+          "profilePath": "https://image.tmdb.org/t/p/w185/zCAqu5hpjvjpC9J1Y9Xs7Di0hUC.jpg"
+        },
+        {
+          "id": 230440,
+          "name": "Brijendra Kala",
+          "character": "K K Srivastav",
+          "profilePath": "https://image.tmdb.org/t/p/w185/wogG1hX0EHzAhnfnGpN3tY3Ch6n.jpg"
+        },
+        {
+          "id": 112953,
+          "name": "Ram Kapoor",
+          "character": "Niyazi",
+          "profilePath": "https://image.tmdb.org/t/p/w185/9oZ2btv1Sk6XAzosGzrqujutVoK.jpg"
+        },
+        {
+          "id": 227326,
+          "name": "Mukul Dev",
+          "character": "Azhar Maqsood",
+          "profilePath": "https://image.tmdb.org/t/p/w185/lCi90n8qUz0TsHVtfZkX4DRLDA5.jpg"
+        },
+        {
+          "id": 1768799,
+          "name": "Suhail Nayyar",
+          "character": "Dhruv Kumar Singh",
+          "profilePath": "https://image.tmdb.org/t/p/w185/sJnZWHoNsQCpIm3XDhmSEYNisyV.jpg"
+        },
+        {
+          "id": 1838419,
+          "name": "Sandeep Anand",
+          "character": "Shambhu",
+          "profilePath": "https://image.tmdb.org/t/p/w185/7OgABgteClDRrhxy0OCbN7Bow6K.jpg"
+        },
+        {
+          "id": 42208,
+          "name": "Gulshan Grover",
+          "character": "General Mir",
+          "profilePath": "https://image.tmdb.org/t/p/w185/hmGFOgCnYVUpeY1gTc0gx4QUCOF.jpg"
+        }
+      ],
+      "platforms": [
+        {
+          "key": "netflix",
+          "name": "Netflix",
+          "deepLinkUrl": "https://www.netflix.com/search?q=Udta%20Teer"
+        }
+      ],
+      "trailerUrl": "https://www.youtube.com/watch?v=_OoRiGvO02s"
+    },
+    {
       "id": 19404,
       "title": "Dilwale Dulhania Le Jayenge",
       "originalTitle": "दिलवाले दुल्हनिया ले जायेंगे",
@@ -4702,97 +4793,6 @@
       "trailerUrl": "https://www.youtube.com/watch?v=oIZ4U21DRlM"
     },
     {
-      "id": 1375156,
-      "title": "Udta Teer",
-      "originalTitle": "उड़ता तीर",
-      "releaseYear": 2026,
-      "runtimeMinutes": 137,
-      "genres": [
-        "Comedy",
-        "Action"
-      ],
-      "language": "hi",
-      "languageLabel": "Hindi",
-      "rating": 5.8,
-      "voteCount": 15,
-      "overview": "An amnesiac Pakistani spy wakes up believing he is a patriotic Indian counter-terrorism officer.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/kh8Fh3Dj77L3O0LHZeBrisH8jKv.jpg",
-      "ambientColor": "#e11d48",
-      "isUpcoming": false,
-      "ottReleaseNote": "New on Netflix",
-      "cast": [
-        {
-          "id": 1033157,
-          "name": "Ayushmann Khurrana",
-          "character": "Vikrant Thapar / Bilal Ahmad",
-          "profilePath": "https://image.tmdb.org/t/p/w185/qbdclvnDkJxPX7OQqmMY7w9ekBP.jpg"
-        },
-        {
-          "id": 1848952,
-          "name": "Sara Ali Khan",
-          "character": "Yamini",
-          "profilePath": "https://image.tmdb.org/t/p/w185/nRtF9kNgIt9q52jy89cyZBimUPs.jpg"
-        },
-        {
-          "id": 86212,
-          "name": "Rahul Bose",
-          "character": "M D Burman",
-          "profilePath": "https://image.tmdb.org/t/p/w185/6T0xhsganOB8SI48HCGd99XKj9l.jpg"
-        },
-        {
-          "id": 1245856,
-          "name": "Supriya Pilgaonkar",
-          "character": "Maa",
-          "profilePath": "https://image.tmdb.org/t/p/w185/zCAqu5hpjvjpC9J1Y9Xs7Di0hUC.jpg"
-        },
-        {
-          "id": 230440,
-          "name": "Brijendra Kala",
-          "character": "K K Srivastav",
-          "profilePath": "https://image.tmdb.org/t/p/w185/wogG1hX0EHzAhnfnGpN3tY3Ch6n.jpg"
-        },
-        {
-          "id": 112953,
-          "name": "Ram Kapoor",
-          "character": "Niyazi",
-          "profilePath": "https://image.tmdb.org/t/p/w185/9oZ2btv1Sk6XAzosGzrqujutVoK.jpg"
-        },
-        {
-          "id": 227326,
-          "name": "Mukul Dev",
-          "character": "Azhar Maqsood",
-          "profilePath": "https://image.tmdb.org/t/p/w185/lCi90n8qUz0TsHVtfZkX4DRLDA5.jpg"
-        },
-        {
-          "id": 1768799,
-          "name": "Suhail Nayyar",
-          "character": "Dhruv Kumar Singh",
-          "profilePath": "https://image.tmdb.org/t/p/w185/sJnZWHoNsQCpIm3XDhmSEYNisyV.jpg"
-        },
-        {
-          "id": 1838419,
-          "name": "Sandeep Anand",
-          "character": "Shambhu",
-          "profilePath": "https://image.tmdb.org/t/p/w185/7OgABgteClDRrhxy0OCbN7Bow6K.jpg"
-        },
-        {
-          "id": 42208,
-          "name": "Gulshan Grover",
-          "character": "General Mir",
-          "profilePath": "https://image.tmdb.org/t/p/w185/hmGFOgCnYVUpeY1gTc0gx4QUCOF.jpg"
-        }
-      ],
-      "platforms": [
-        {
-          "key": "netflix",
-          "name": "Netflix",
-          "deepLinkUrl": "https://www.netflix.com/search?q=Udta%20Teer"
-        }
-      ],
-      "trailerUrl": "https://www.youtube.com/watch?v=_OoRiGvO02s"
-    },
-    {
       "id": 360814,
       "title": "Dangal",
       "originalTitle": "दंगल",
@@ -4883,98 +4883,6 @@
         }
       ],
       "trailerUrl": "https://www.youtube.com/watch?v=9jyD4Ykbq8Y"
-    },
-    {
-      "id": 1029827,
-      "title": "Drishyam 2",
-      "originalTitle": "दृश्यम 2",
-      "releaseYear": 2022,
-      "runtimeMinutes": 140,
-      "genres": [
-        "Thriller",
-        "Drama",
-        "Mystery"
-      ],
-      "language": "hi",
-      "languageLabel": "Hindi",
-      "rating": 8,
-      "voteCount": 144,
-      "overview": "7 years after the case related to Vijay Salgaonkar and his family was closed, a series of unexpected events bring truth to light that threatens to change everything for the Salgaonkars. Can Vijay save his family this time?",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/sACyr4aoAiOr97HvevgcxDmOYVL.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/x7iT9Xf1Qkz9LTN4TGazdX7fuhX.jpg",
-      "ambientColor": "#e11d48",
-      "isUpcoming": false,
-      "ottReleaseNote": "New on Amazon Prime Video",
-      "cast": [
-        {
-          "id": 42803,
-          "name": "Ajay Devgn",
-          "character": "Vijay Salgaonkar",
-          "profilePath": "https://image.tmdb.org/t/p/w185/vnHQQFzTjJ0sv14DGMIoKa3qTxN.jpg"
-        },
-        {
-          "id": 87328,
-          "name": "Akshaye Khanna",
-          "character": "IG Tarun Ahlawat",
-          "profilePath": "https://image.tmdb.org/t/p/w185/kRPLQ908NrKejOwG6i3ypBd9qDq.jpg"
-        },
-        {
-          "id": 55062,
-          "name": "Tabu",
-          "character": "Meera Deshmukh",
-          "profilePath": "https://image.tmdb.org/t/p/w185/cvt5nvCHr1ICf5u8A2mlzLQ8LsV.jpg"
-        },
-        {
-          "id": 145628,
-          "name": "Shriya Saran",
-          "character": "Nandini Salgaonkar",
-          "profilePath": "https://image.tmdb.org/t/p/w185/ioOgKBSCJhOdKoZpg86ld7zANbf.jpg"
-        },
-        {
-          "id": 1527501,
-          "name": "Ishita Dutta",
-          "character": "Anju Salgaonkar",
-          "profilePath": "https://image.tmdb.org/t/p/w185/fO1yfVsuy5z71SFJUvNtS2rcp8m.jpg"
-        },
-        {
-          "id": 3127564,
-          "name": "Mrunal Jadhav",
-          "character": "Anu Salgaonkar",
-          "profilePath": "https://image.tmdb.org/t/p/w185/h5zDVyqGheKpMTKY5khKsTv23Gv.jpg"
-        },
-        {
-          "id": 78922,
-          "name": "Rajat Kapoor",
-          "character": "Mahesh Deshmukh",
-          "profilePath": "https://image.tmdb.org/t/p/w185/8IF24mMUSspmXHbxCMMbMaz3WRj.jpg"
-        },
-        {
-          "id": 76789,
-          "name": "Saurabh Shukla",
-          "character": "Murad Ali",
-          "profilePath": "https://image.tmdb.org/t/p/w185/uFGVBmRIHLAQkYYSI2lSXOxMi4f.jpg"
-        },
-        {
-          "id": 494552,
-          "name": "Kamlesh Sawant",
-          "character": "Laxmikant Gaitonde",
-          "profilePath": "https://image.tmdb.org/t/p/w185/wtw6SSvi5TINvjF7q9n2yFPN37h.jpg"
-        },
-        {
-          "id": 3483737,
-          "name": "Yogesh Soman",
-          "character": "Inspector Vinayak Sawant",
-          "profilePath": "https://image.tmdb.org/t/p/w185/aH18StszVJtsFugIGwWynL4KUch.jpg"
-        }
-      ],
-      "platforms": [
-        {
-          "key": "prime",
-          "name": "Amazon Prime Video",
-          "deepLinkUrl": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Drishyam%202"
-        }
-      ],
-      "trailerUrl": "https://www.youtube.com/watch?v=cxA2y9Tgl7o"
     },
     {
       "id": 1160018,
@@ -5157,6 +5065,98 @@
         }
       ],
       "trailerUrl": "https://www.youtube.com/watch?v=Mf8Yiy3FL24"
+    },
+    {
+      "id": 1029827,
+      "title": "Drishyam 2",
+      "originalTitle": "दृश्यम 2",
+      "releaseYear": 2022,
+      "runtimeMinutes": 140,
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Mystery"
+      ],
+      "language": "hi",
+      "languageLabel": "Hindi",
+      "rating": 8,
+      "voteCount": 144,
+      "overview": "7 years after the case related to Vijay Salgaonkar and his family was closed, a series of unexpected events bring truth to light that threatens to change everything for the Salgaonkars. Can Vijay save his family this time?",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/sACyr4aoAiOr97HvevgcxDmOYVL.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/x7iT9Xf1Qkz9LTN4TGazdX7fuhX.jpg",
+      "ambientColor": "#e11d48",
+      "isUpcoming": false,
+      "ottReleaseNote": "New on Amazon Prime Video",
+      "cast": [
+        {
+          "id": 42803,
+          "name": "Ajay Devgn",
+          "character": "Vijay Salgaonkar",
+          "profilePath": "https://image.tmdb.org/t/p/w185/vnHQQFzTjJ0sv14DGMIoKa3qTxN.jpg"
+        },
+        {
+          "id": 87328,
+          "name": "Akshaye Khanna",
+          "character": "IG Tarun Ahlawat",
+          "profilePath": "https://image.tmdb.org/t/p/w185/kRPLQ908NrKejOwG6i3ypBd9qDq.jpg"
+        },
+        {
+          "id": 55062,
+          "name": "Tabu",
+          "character": "Meera Deshmukh",
+          "profilePath": "https://image.tmdb.org/t/p/w185/cvt5nvCHr1ICf5u8A2mlzLQ8LsV.jpg"
+        },
+        {
+          "id": 145628,
+          "name": "Shriya Saran",
+          "character": "Nandini Salgaonkar",
+          "profilePath": "https://image.tmdb.org/t/p/w185/ioOgKBSCJhOdKoZpg86ld7zANbf.jpg"
+        },
+        {
+          "id": 1527501,
+          "name": "Ishita Dutta",
+          "character": "Anju Salgaonkar",
+          "profilePath": "https://image.tmdb.org/t/p/w185/fO1yfVsuy5z71SFJUvNtS2rcp8m.jpg"
+        },
+        {
+          "id": 3127564,
+          "name": "Mrunal Jadhav",
+          "character": "Anu Salgaonkar",
+          "profilePath": "https://image.tmdb.org/t/p/w185/h5zDVyqGheKpMTKY5khKsTv23Gv.jpg"
+        },
+        {
+          "id": 78922,
+          "name": "Rajat Kapoor",
+          "character": "Mahesh Deshmukh",
+          "profilePath": "https://image.tmdb.org/t/p/w185/8IF24mMUSspmXHbxCMMbMaz3WRj.jpg"
+        },
+        {
+          "id": 76789,
+          "name": "Saurabh Shukla",
+          "character": "Murad Ali",
+          "profilePath": "https://image.tmdb.org/t/p/w185/uFGVBmRIHLAQkYYSI2lSXOxMi4f.jpg"
+        },
+        {
+          "id": 494552,
+          "name": "Kamlesh Sawant",
+          "character": "Laxmikant Gaitonde",
+          "profilePath": "https://image.tmdb.org/t/p/w185/wtw6SSvi5TINvjF7q9n2yFPN37h.jpg"
+        },
+        {
+          "id": 3483737,
+          "name": "Yogesh Soman",
+          "character": "Inspector Vinayak Sawant",
+          "profilePath": "https://image.tmdb.org/t/p/w185/aH18StszVJtsFugIGwWynL4KUch.jpg"
+        }
+      ],
+      "platforms": [
+        {
+          "key": "prime",
+          "name": "Amazon Prime Video",
+          "deepLinkUrl": "https://www.primevideo.com/search/ref=atv_nb_sr?phrase=Drishyam%202"
+        }
+      ],
+      "trailerUrl": "https://www.youtube.com/watch?v=cxA2y9Tgl7o"
     },
     {
       "id": 10757,
@@ -6086,7 +6086,7 @@
       "language": "te",
       "languageLabel": "Telugu",
       "rating": 8.2,
-      "voteCount": 19,
+      "voteCount": 20,
       "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
@@ -6337,7 +6337,7 @@
       "language": "te",
       "languageLabel": "Telugu",
       "rating": 7.7,
-      "voteCount": 1804,
+      "voteCount": 1806,
       "overview": "A fictional history of two legendary revolutionaries' journey away from home before they began fighting for their country in the 1920s.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/wE0I6efAW4cDDmZQWtwZMOW44EJ.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/i0Y0wP8H6SRgjr6QmuwbtQbS24D.jpg",
@@ -6889,7 +6889,7 @@
       "language": "te",
       "languageLabel": "Telugu",
       "rating": 7.6,
-      "voteCount": 1006,
+      "voteCount": 1007,
       "overview": "The young Shivudu is left as a foundling in a small village by his mother. By the time he’s grown up, it has become apparent that he possesses exceptional gifts. He meets the beautiful warrior princess Avanthika and learns that her queen has been held captive for the last 25 years. Shividu sets off to rescue her, discovering his own origins in the process.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/9BAjt8nSSms62uOVYn1t3C3dVto.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/e9ZEuHGHZ06AToHlfN1L7nejJ7W.jpg",
@@ -7950,91 +7950,6 @@
         }
       ],
       "trailerUrl": "https://www.youtube.com/watch?v=4YEAToQJJKs"
-    },
-    {
-      "id": 1443136,
-      "title": "Chennai Love Story",
-      "originalTitle": "చెన్నై లవ్ స్టొరీ",
-      "releaseYear": 2026,
-      "runtimeMinutes": 184,
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "language": "te",
-      "languageLabel": "Telugu",
-      "rating": 5.8,
-      "voteCount": 8,
-      "overview": "Two young people navigate their first experience of love, dealing with its powerful emotions and obstacles while discovering the delicate nature of newfound romance.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/qrtPpMEdWCAM6ybsTvD9rcwdWIS.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/bccUtSQMXlZ5Cy2pYGuxg4bwHAr.jpg",
-      "ambientColor": "#d97706",
-      "isUpcoming": false,
-      "ottReleaseNote": "New on SonyLIV",
-      "cast": [
-        {
-          "id": 2934345,
-          "name": "Sri Gouri Priya Reddy",
-          "character": "Nivedita \"Nivi\"",
-          "profilePath": "https://image.tmdb.org/t/p/w185/aLUBrLtig6XjNltUXRQyNXbTCiV.jpg"
-        },
-        {
-          "id": 2045437,
-          "name": "Kiran Abbavaram",
-          "character": "Steven Shankar",
-          "profilePath": "https://image.tmdb.org/t/p/w185/zzmj6hKSQCp9T8naWs01Fk4dfLk.jpg"
-        },
-        {
-          "id": 1306317,
-          "name": "Thrigun",
-          "character": "Ajay",
-          "profilePath": "https://image.tmdb.org/t/p/w185/jONRFFiUG3qEIaPOUaUoC3eDi6E.jpg"
-        },
-        {
-          "id": 3226921,
-          "name": "Sirisha Hanumanth",
-          "character": "Nivi's Friend",
-          "profilePath": "https://image.tmdb.org/t/p/w185/maLOWkPpqDlvoH7JKFIr9nZJ2d8.jpg"
-        },
-        {
-          "id": 2478017,
-          "name": "Naveen Neni",
-          "character": "Nivi's Friend",
-          "profilePath": "https://image.tmdb.org/t/p/w185/xoFaW0c4vLJNHMqkMUJ1GXskEIh.jpg"
-        },
-        {
-          "id": 6377603,
-          "name": "pooja dabbiru",
-          "character": "Nivi's Friend",
-          "profilePath": null
-        },
-        {
-          "id": 966691,
-          "name": "Devi Prasad",
-          "character": "Nivi's Father",
-          "profilePath": "https://image.tmdb.org/t/p/w185/l63FZ8rFIc5jLz8dAzoKcLfKBQb.jpg"
-        },
-        {
-          "id": 1972410,
-          "name": "Pramodini Pammi",
-          "character": "Nivi's Mother",
-          "profilePath": "https://image.tmdb.org/t/p/w185/5678celBmFlkvoaUbRf5fUnBNHx.jpg"
-        },
-        {
-          "id": 3008640,
-          "name": "Deepa Shankar",
-          "character": "Chennai CMTC Bus Passenger",
-          "profilePath": "https://image.tmdb.org/t/p/w185/c2TWkplAbG78Q129WT1mrMXoPeH.jpg"
-        }
-      ],
-      "platforms": [
-        {
-          "key": "sonyliv",
-          "name": "SonyLIV",
-          "deepLinkUrl": "https://www.sonyliv.com/search/Chennai%20Love%20Story"
-        }
-      ],
-      "trailerUrl": "https://www.youtube.com/watch?v=Zns2yEWQ7U0"
     },
     {
       "id": 564147,
@@ -14364,7 +14279,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.1,
-      "voteCount": 9594,
+      "voteCount": 9601,
       "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
@@ -14382,7 +14297,7 @@
           "id": 505710,
           "name": "Zendaya",
           "character": "Chani",
-          "profilePath": "https://image.tmdb.org/t/p/w185/xGBD4qX2kx1sxl9ZcgaSPlfUAVK.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/3WdOloHpjtjL96uVOhFRRCcYSwq.jpg"
         },
         {
           "id": 933238,
@@ -14455,7 +14370,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.5,
-      "voteCount": 13584,
+      "voteCount": 13589,
       "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
@@ -14546,7 +14461,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.9,
-      "voteCount": 30998,
+      "voteCount": 31005,
       "overview": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
@@ -14638,10 +14553,10 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.6,
-      "voteCount": 9582,
+      "voteCount": 9590,
       "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/umtXaHDmICqfgoQGghx11Y3sSCW.jpg",
       "ambientColor": "#f97316",
       "isUpcoming": false,
       "ottReleaseNote": "New on Amazon Prime Video",
@@ -14730,7 +14645,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.8,
-      "voteCount": 587,
+      "voteCount": 611,
       "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
@@ -14748,7 +14663,7 @@
           "id": 1245,
           "name": "Scarlett Johansson",
           "character": "Venus Nova (voice)",
-          "profilePath": "https://image.tmdb.org/t/p/w185/eFddgAjQ5AtOtXND4Urg6c7EIQo.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg"
         },
         {
           "id": 2887,
@@ -14917,7 +14832,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 4,
-      "voteCount": 1273,
+      "voteCount": 1275,
       "overview": "Will Radford is a top analyst for Homeland Security who tracks potential threats through a mass surveillance program, until one day an attack by an unknown entity leads him to question whether the government is hiding something from him... and from the rest of the world.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/yvirUYrva23IudARHn3mMGVxWqM.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
@@ -15100,7 +15015,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8,
-      "voteCount": 13313,
+      "voteCount": 13319,
       "overview": "The story of J. Robert Oppenheimer's role in the development of the atomic bomb during World War II.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
@@ -15192,7 +15107,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.2,
-      "voteCount": 33850,
+      "voteCount": 33854,
       "overview": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
@@ -15284,7 +15199,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.5,
-      "voteCount": 42505,
+      "voteCount": 42512,
       "overview": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
@@ -15302,7 +15217,7 @@
           "id": 1813,
           "name": "Anne Hathaway",
           "character": "Brand",
-          "profilePath": "https://image.tmdb.org/t/p/w185/s6tflSD20MGz04ZR2R1lZvhmC4Y.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/n7f4HiK0APyVgTeEL8FG4sZrKYp.jpg"
         },
         {
           "id": 3895,
@@ -15386,7 +15301,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.7,
-      "voteCount": 29611,
+      "voteCount": 29615,
       "overview": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
@@ -15478,7 +15393,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.4,
-      "voteCount": 41237,
+      "voteCount": 41241,
       "overview": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: \"inception\", the implantation of another person's idea into a target's subconscious.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
@@ -15848,8 +15763,8 @@
       ],
       "language": "en",
       "languageLabel": "English",
-      "rating": 7.6,
-      "voteCount": 119,
+      "rating": 7.7,
+      "voteCount": 121,
       "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
@@ -15938,8 +15853,8 @@
       ],
       "language": "en",
       "languageLabel": "English",
-      "rating": 6.7,
-      "voteCount": 19,
+      "rating": 6.8,
+      "voteCount": 20,
       "overview": "An impossible bright light over the tiny town of Bethlehem astonishes even distant lands. But for three kings, it fulfills a prophecy signaling the birth of a new ruler. Terrified of regime change or even death, they set out on a high-stakes journey to pay tribute to the newborn king. But when they arrive, their shocking discovery changes their lives, and the entire world, forever.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/pNqSTOACufAVr8GPLz0qXmxAYNs.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg",
@@ -16113,7 +16028,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 6.3,
-      "voteCount": 331,
+      "voteCount": 342,
       "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
@@ -16455,7 +16370,7 @@
           "id": 524,
           "name": "Natalie Portman",
           "character": "Polina Polinski",
-          "profilePath": "https://image.tmdb.org/t/p/w185/oGdp2mPTrt9AzLYgMr2xcbRwuNH.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/edPU5HxncLWa1YkgRPNkSd68ONG.jpg"
         },
         {
           "id": 974169,
@@ -16737,7 +16652,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 6.4,
-      "voteCount": 618,
+      "voteCount": 621,
       "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
@@ -16829,9 +16744,9 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 6.5,
-      "voteCount": 1793,
+      "voteCount": 1845,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
       "ambientColor": "#f97316",
       "isUpcoming": true,
@@ -17262,7 +17177,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 6.7,
-      "voteCount": 266,
+      "voteCount": 275,
       "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/3WtMvpa21veH78hTvXATpuyA2N.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
@@ -17347,7 +17262,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.2,
-      "voteCount": 716,
+      "voteCount": 718,
       "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
@@ -17433,7 +17348,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.6,
-      "voteCount": 193,
+      "voteCount": 195,
       "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
@@ -17520,7 +17435,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7,
-      "voteCount": 239,
+      "voteCount": 241,
       "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
@@ -17545,7 +17460,7 @@
           "id": 1245,
           "name": "Scarlett Johansson",
           "character": "Hester Pearl",
-          "profilePath": "https://image.tmdb.org/t/p/w185/eFddgAjQ5AtOtXND4Urg6c7EIQo.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg"
         },
         {
           "id": 5267696,
@@ -19562,8 +19477,8 @@
       ],
       "language": "en",
       "languageLabel": "English",
-      "rating": 7.1,
-      "voteCount": 24,
+      "rating": 6.9,
+      "voteCount": 26,
       "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
