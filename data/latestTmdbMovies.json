@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2027-01-02T05:01:36.768Z",
+  "syncedAt": "2027-01-02T13:07:37.385Z",
   "region": "IN",
   "count": 245,
   "movies": [
@@ -573,7 +573,7 @@
       "language": "ml",
       "languageLabel": "Malayalam",
       "rating": 6.9,
-      "voteCount": 270,
+      "voteCount": 271,
       "overview": "In Mumbai, Nurse Prabha's routine is troubled when she receives an unexpected gift from her estranged husband. Her younger roommate, Anu, tries in vain to find a spot in the city to be intimate with her boyfriend. A trip to a beach town allows them to find a space for their desires to manifest.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/ruImrzB4POsrgwCMozmOBV67zs5.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/xrIicBg0Ac4oQ6cwUPKJxwtqhOQ.jpg",
@@ -2499,8 +2499,8 @@
       "rating": 7.5,
       "voteCount": 2,
       "overview": "Three strangers Jayanthan, Veena, and Shruthi cross paths in unexpected ways, setting  off a heartwarming journey filled with laughter, emotions, and surprising connections. As their  lives intertwine, they discover the beauty of human relationships and the power of  understanding, leading to a fresh perspective on life, love, and the bonds that bring people  together.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/jxUi4nDuWq8qz49B3D1rxU9AvRm.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/3opTYdoOqjJeofV2JIqPtpH2Dr0.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/88EcWV4VI6BZVEwzdulq7NUbZdA.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/d8MsjGoq4DqVUPeuV82856AaNSB.jpg",
       "ambientColor": "#ef4444",
       "isUpcoming": false,
       "ottReleaseNote": "New on ZEE5",
@@ -2551,19 +2551,19 @@
           "id": 5850335,
           "name": "Aravind S K",
           "character": "Cast",
-          "profilePath": null
+          "profilePath": "https://image.tmdb.org/t/p/w185/c4dxXtoU9NsoqgZr0ebfGRBywsP.jpg"
         },
         {
           "id": 3765271,
           "name": "Karate Karthi",
           "character": "Cast",
-          "profilePath": null
+          "profilePath": "https://image.tmdb.org/t/p/w185/a1aJWseH0mBg9xKadBbeoU22gcg.jpg"
         },
         {
           "id": 6046129,
           "name": "Priya Krishnan",
           "character": "Cast",
-          "profilePath": "https://image.tmdb.org/t/p/w185/mEejRshGzYw0NAGJLi0c7kb93wu.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/mFsS0mZddzRhD7x5zC0fEM5Uf3Q.jpg"
         }
       ],
       "platforms": [
@@ -3005,7 +3005,7 @@
       "voteCount": 24,
       "overview": "In rural Tamil Nadu, two inseparable childhood friends navigate a world shaped by caste, violence and toxic masculinity, until a compassionate woman enters their lives and quietly challenges the social order around them.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/o3r5DmWhOKdFmeIUoRJj4CvCqOP.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/wlJmF47IHYwzVpG1qA6aYA0UHj.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/9jAEEcLJNsDd6PM1dD5WFZJeunA.jpg",
       "ambientColor": "#ef4444",
       "isUpcoming": false,
       "ottReleaseNote": "New on Netflix",
@@ -6086,7 +6086,7 @@
       "language": "te",
       "languageLabel": "Telugu",
       "rating": 8.2,
-      "voteCount": 20,
+      "voteCount": 21,
       "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
@@ -6268,8 +6268,8 @@
       ],
       "language": "te",
       "languageLabel": "Telugu",
-      "rating": 8,
-      "voteCount": 2,
+      "rating": 7.3,
+      "voteCount": 3,
       "overview": "Krishna writes edgy and raunchy books under his wife Rukmini's name as a pseudonym, concealing his identity as the true author behind the provocative novels.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/eFTRw95lgDGbf5nUvcCUamXhkRI.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/1YIpHX5OJcZXgJW6rWnESPQCZWp.jpg",
@@ -14097,7 +14097,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.4,
-      "voteCount": 8067,
+      "voteCount": 8086,
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
@@ -14188,7 +14188,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.2,
-      "voteCount": 601,
+      "voteCount": 612,
       "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
@@ -14279,7 +14279,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.1,
-      "voteCount": 9601,
+      "voteCount": 9607,
       "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
@@ -14358,97 +14358,6 @@
       "trailerUrl": "https://www.youtube.com/watch?v=oOKHVtgPJ00"
     },
     {
-      "id": 771,
-      "title": "Home Alone",
-      "originalTitle": "Home Alone",
-      "releaseYear": 1990,
-      "runtimeMinutes": 103,
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "language": "en",
-      "languageLabel": "English",
-      "rating": 7.5,
-      "voteCount": 13589,
-      "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-      "ambientColor": "#f97316",
-      "isUpcoming": false,
-      "ottReleaseNote": "New on JioHotstar",
-      "cast": [
-        {
-          "id": 11510,
-          "name": "Macaulay Culkin",
-          "character": "Kevin",
-          "profilePath": "https://image.tmdb.org/t/p/w185/5We9Y4zUJ5TUnRgfmkzWQx0mLIF.jpg"
-        },
-        {
-          "id": 4517,
-          "name": "Joe Pesci",
-          "character": "Harry",
-          "profilePath": "https://image.tmdb.org/t/p/w185/1WHLXwT0TDZDWFVRcFve1B0EjNK.jpg"
-        },
-        {
-          "id": 11511,
-          "name": "Daniel Stern",
-          "character": "Marv",
-          "profilePath": "https://image.tmdb.org/t/p/w185/939oerf8bJPrqT2a0N0oGuM1bjn.jpg"
-        },
-        {
-          "id": 11512,
-          "name": "John Heard",
-          "character": "Peter",
-          "profilePath": "https://image.tmdb.org/t/p/w185/zjhcxrCFK4q0C1gtVmeN8FeqCw0.jpg"
-        },
-        {
-          "id": 66288,
-          "name": "Roberts Blossom",
-          "character": "Marley",
-          "profilePath": "https://image.tmdb.org/t/p/w185/CP19Dvjvx2xSrkyJQEdmAC4wug.jpg"
-        },
-        {
-          "id": 11514,
-          "name": "Catherine O'Hara",
-          "character": "Kate",
-          "profilePath": "https://image.tmdb.org/t/p/w185/gI2RyymLJ9ZrhEyJSD5EqSvFpCX.jpg"
-        },
-        {
-          "id": 11515,
-          "name": "Angela Goethals",
-          "character": "Linnie",
-          "profilePath": "https://image.tmdb.org/t/p/w185/uX0ZLfklHtIk4IHZqduEvlOiNBL.jpg"
-        },
-        {
-          "id": 11516,
-          "name": "Devin Ratray",
-          "character": "Buzz",
-          "profilePath": "https://image.tmdb.org/t/p/w185/uQAINK3xU0SdJXupMtdxzwGc4CS.jpg"
-        },
-        {
-          "id": 11517,
-          "name": "Gerry Bamman",
-          "character": "Uncle Frank",
-          "profilePath": "https://image.tmdb.org/t/p/w185/hiMgT6OYvmdgz758vbw4y9iEAns.jpg"
-        },
-        {
-          "id": 11518,
-          "name": "Hillary Wolf",
-          "character": "Megan",
-          "profilePath": "https://image.tmdb.org/t/p/w185/80kzfDHcFnolZaX08MTkdxVGrm9.jpg"
-        }
-      ],
-      "platforms": [
-        {
-          "key": "hotstar",
-          "name": "JioHotstar",
-          "deepLinkUrl": "https://www.hotstar.com/in/explore?search_query=Home%20Alone"
-        }
-      ],
-      "trailerUrl": "https://www.youtube.com/watch?v=KsKosCOH7iY"
-    },
-    {
       "id": 671,
       "title": "Harry Potter and the Philosopher's Stone",
       "originalTitle": "Harry Potter and the Philosopher's Stone",
@@ -14461,7 +14370,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.9,
-      "voteCount": 31005,
+      "voteCount": 31010,
       "overview": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
@@ -14540,6 +14449,97 @@
       "trailerUrl": "https://www.youtube.com/watch?v=l91Km49W9qI"
     },
     {
+      "id": 771,
+      "title": "Home Alone",
+      "originalTitle": "Home Alone",
+      "releaseYear": 1990,
+      "runtimeMinutes": 103,
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "language": "en",
+      "languageLabel": "English",
+      "rating": 7.5,
+      "voteCount": 13592,
+      "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+      "ambientColor": "#f97316",
+      "isUpcoming": false,
+      "ottReleaseNote": "New on JioHotstar",
+      "cast": [
+        {
+          "id": 11510,
+          "name": "Macaulay Culkin",
+          "character": "Kevin",
+          "profilePath": "https://image.tmdb.org/t/p/w185/5We9Y4zUJ5TUnRgfmkzWQx0mLIF.jpg"
+        },
+        {
+          "id": 4517,
+          "name": "Joe Pesci",
+          "character": "Harry",
+          "profilePath": "https://image.tmdb.org/t/p/w185/1WHLXwT0TDZDWFVRcFve1B0EjNK.jpg"
+        },
+        {
+          "id": 11511,
+          "name": "Daniel Stern",
+          "character": "Marv",
+          "profilePath": "https://image.tmdb.org/t/p/w185/939oerf8bJPrqT2a0N0oGuM1bjn.jpg"
+        },
+        {
+          "id": 11512,
+          "name": "John Heard",
+          "character": "Peter",
+          "profilePath": "https://image.tmdb.org/t/p/w185/zjhcxrCFK4q0C1gtVmeN8FeqCw0.jpg"
+        },
+        {
+          "id": 66288,
+          "name": "Roberts Blossom",
+          "character": "Marley",
+          "profilePath": "https://image.tmdb.org/t/p/w185/CP19Dvjvx2xSrkyJQEdmAC4wug.jpg"
+        },
+        {
+          "id": 11514,
+          "name": "Catherine O'Hara",
+          "character": "Kate",
+          "profilePath": "https://image.tmdb.org/t/p/w185/gI2RyymLJ9ZrhEyJSD5EqSvFpCX.jpg"
+        },
+        {
+          "id": 11515,
+          "name": "Angela Goethals",
+          "character": "Linnie",
+          "profilePath": "https://image.tmdb.org/t/p/w185/uX0ZLfklHtIk4IHZqduEvlOiNBL.jpg"
+        },
+        {
+          "id": 11516,
+          "name": "Devin Ratray",
+          "character": "Buzz",
+          "profilePath": "https://image.tmdb.org/t/p/w185/uQAINK3xU0SdJXupMtdxzwGc4CS.jpg"
+        },
+        {
+          "id": 11517,
+          "name": "Gerry Bamman",
+          "character": "Uncle Frank",
+          "profilePath": "https://image.tmdb.org/t/p/w185/hiMgT6OYvmdgz758vbw4y9iEAns.jpg"
+        },
+        {
+          "id": 11518,
+          "name": "Hillary Wolf",
+          "character": "Megan",
+          "profilePath": "https://image.tmdb.org/t/p/w185/80kzfDHcFnolZaX08MTkdxVGrm9.jpg"
+        }
+      ],
+      "platforms": [
+        {
+          "key": "hotstar",
+          "name": "JioHotstar",
+          "deepLinkUrl": "https://www.hotstar.com/in/explore?search_query=Home%20Alone"
+        }
+      ],
+      "trailerUrl": "https://www.youtube.com/watch?v=KsKosCOH7iY"
+    },
+    {
       "id": 687163,
       "title": "Project Hail Mary",
       "originalTitle": "Project Hail Mary",
@@ -14553,7 +14553,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.6,
-      "voteCount": 9590,
+      "voteCount": 9598,
       "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/umtXaHDmICqfgoQGghx11Y3sSCW.jpg",
@@ -14645,7 +14645,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.8,
-      "voteCount": 611,
+      "voteCount": 619,
       "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
@@ -14736,7 +14736,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.8,
-      "voteCount": 16599,
+      "voteCount": 16613,
       "overview": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
@@ -14923,7 +14923,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.1,
-      "voteCount": 7243,
+      "voteCount": 7252,
       "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
@@ -15015,7 +15015,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8,
-      "voteCount": 13319,
+      "voteCount": 13322,
       "overview": "The story of J. Robert Oppenheimer's role in the development of the atomic bomb during World War II.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
@@ -15107,7 +15107,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.2,
-      "voteCount": 33854,
+      "voteCount": 33859,
       "overview": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
@@ -15149,7 +15149,7 @@
           "id": 1245,
           "name": "Scarlett Johansson",
           "character": "Natasha Romanoff / Black Widow",
-          "profilePath": "https://image.tmdb.org/t/p/w185/eFddgAjQ5AtOtXND4Urg6c7EIQo.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg"
         },
         {
           "id": 1896,
@@ -15199,7 +15199,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.5,
-      "voteCount": 42512,
+      "voteCount": 42515,
       "overview": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
@@ -15217,7 +15217,7 @@
           "id": 1813,
           "name": "Anne Hathaway",
           "character": "Brand",
-          "profilePath": "https://image.tmdb.org/t/p/w185/n7f4HiK0APyVgTeEL8FG4sZrKYp.jpg"
+          "profilePath": "https://image.tmdb.org/t/p/w185/s6tflSD20MGz04ZR2R1lZvhmC4Y.jpg"
         },
         {
           "id": 3895,
@@ -15393,7 +15393,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.4,
-      "voteCount": 41241,
+      "voteCount": 41245,
       "overview": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: \"inception\", the implantation of another person's idea into a target's subconscious.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
@@ -15583,8 +15583,8 @@
       ],
       "language": "en",
       "languageLabel": "English",
-      "rating": 6.6,
-      "voteCount": 4,
+      "rating": 6.5,
+      "voteCount": 5,
       "overview": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/wEjt5Hxb0YxQDrOIs4zLXhh9mzE.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/eEHzyly6Vzl82KOWr0IMK96QvvQ.jpg",
@@ -15764,7 +15764,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.7,
-      "voteCount": 121,
+      "voteCount": 122,
       "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
@@ -16028,7 +16028,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 6.3,
-      "voteCount": 342,
+      "voteCount": 344,
       "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
@@ -16560,7 +16560,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 6,
-      "voteCount": 208,
+      "voteCount": 209,
       "overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
@@ -16652,7 +16652,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 6.4,
-      "voteCount": 621,
+      "voteCount": 622,
       "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
@@ -16744,10 +16744,10 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 6.5,
-      "voteCount": 1845,
+      "voteCount": 1869,
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "ambientColor": "#f97316",
       "isUpcoming": true,
       "expectedOttDate": "In Theatres • OTT Soon",
@@ -16831,7 +16831,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.4,
-      "voteCount": 1160,
+      "voteCount": 1174,
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
@@ -16918,7 +16918,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 6.9,
-      "voteCount": 170,
+      "voteCount": 176,
       "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/a8xudyesPoFALJ7l56MY27MJivu.jpg",
@@ -17091,7 +17091,7 @@
       "language": "ta",
       "languageLabel": "Tamil",
       "rating": 9.4,
-      "voteCount": 17,
+      "voteCount": 18,
       "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/yebcpkAmZBU2m9JpFUkPwPatgWe.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/hr0N6ce18nYY4TGjirYehHq3ANB.jpg",
@@ -17262,7 +17262,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 8.2,
-      "voteCount": 718,
+      "voteCount": 721,
       "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
@@ -17435,7 +17435,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7,
-      "voteCount": 241,
+      "voteCount": 242,
       "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
@@ -17590,93 +17590,6 @@
       "trailerUrl": null
     },
     {
-      "id": 1504729,
-      "title": "Athimanoharam",
-      "originalTitle": "അതിമനോഹരം",
-      "releaseYear": 2026,
-      "runtimeMinutes": 180,
-      "genres": [
-        "Drama",
-        "Thriller",
-        "Comedy"
-      ],
-      "language": "ml",
-      "languageLabel": "Malayalam",
-      "rating": 7,
-      "voteCount": 2,
-      "overview": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/tGcLjQm3ZhScvdYIlUSygm3SoIb.jpg",
-      "ambientColor": "#10b981",
-      "isUpcoming": true,
-      "expectedOttDate": "In Theatres • OTT Soon",
-      "ottReleaseNote": "In Theatres • OTT Soon",
-      "cast": [
-        {
-          "id": 82732,
-          "name": "Mohanlal",
-          "character": "SI T.S. Lovelajan",
-          "profilePath": "https://image.tmdb.org/t/p/w185/wvoBULQimwguAGPOHZ8TDoy7jBJ.jpg"
-        },
-        {
-          "id": 237624,
-          "name": "Meera Jasmine",
-          "character": "Naicy 'Naicamma'",
-          "profilePath": "https://image.tmdb.org/t/p/w185/8qCDXQY8GuYcy1bEjlUgl8lcap4.jpg"
-        },
-        {
-          "id": 587719,
-          "name": "Manoj K Jayan",
-          "character": "CI Issac Pothan",
-          "profilePath": "https://image.tmdb.org/t/p/w185/fMab8GC6imzyIzdNncaFRuYGxKj.jpg"
-        },
-        {
-          "id": 111669,
-          "name": "Jagadish",
-          "character": "Majeed M.",
-          "profilePath": "https://image.tmdb.org/t/p/w185/ml3XX5bWPIdHUPvqhW2MYYZ8H7Y.jpg"
-        },
-        {
-          "id": 1037954,
-          "name": "Lalu Alex",
-          "character": "DYSP Bakkar Fakrudeen",
-          "profilePath": "https://image.tmdb.org/t/p/w185/vK4aDoB3W68Ln730mNY9TuYcaTP.jpg"
-        },
-        {
-          "id": 82733,
-          "name": "Mukesh",
-          "character": "Vijayan Panikker",
-          "profilePath": "https://image.tmdb.org/t/p/w185/pr71Cnvv2ouNKGDRmfPoMnSgWlh.jpg"
-        },
-        {
-          "id": 1292383,
-          "name": "Manju Pillai",
-          "character": "Geetha Vijayan Panikkar",
-          "profilePath": "https://image.tmdb.org/t/p/w185/8f6ieQcvTM1Mi28SWG2HnXz2a4q.jpg"
-        },
-        {
-          "id": 2932717,
-          "name": "Prarthana Sandeep",
-          "character": "Rachel Mary 'Thankamma'",
-          "profilePath": "https://image.tmdb.org/t/p/w185/lASCcxy029Wl28B8hWrB4FdbKPO.jpg"
-        },
-        {
-          "id": 2071307,
-          "name": "Bhama Arun",
-          "character": "Gargi Panikker",
-          "profilePath": "https://image.tmdb.org/t/p/w185/tFtpSXaRTddnRDAnQonDjVOIeDX.jpg"
-        },
-        {
-          "id": 1310402,
-          "name": "Irshad",
-          "character": "Venu P S",
-          "profilePath": "https://image.tmdb.org/t/p/w185/fQNMwd91fjYETkiWe8QDD8wNdV.jpg"
-        }
-      ],
-      "platforms": [],
-      "trailerUrl": null
-    },
-    {
       "id": 1619638,
       "title": "Idupu Kayitham",
       "originalTitle": "ఇడుపు కాయితం",
@@ -17764,6 +17677,93 @@
       "trailerUrl": "https://www.youtube.com/watch?v=OXzG2r75T7I"
     },
     {
+      "id": 1504729,
+      "title": "Athimanoharam",
+      "originalTitle": "അതിമനോഹരം",
+      "releaseYear": 2026,
+      "runtimeMinutes": 180,
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Comedy"
+      ],
+      "language": "ml",
+      "languageLabel": "Malayalam",
+      "rating": 7,
+      "voteCount": 2,
+      "overview": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/tGcLjQm3ZhScvdYIlUSygm3SoIb.jpg",
+      "ambientColor": "#10b981",
+      "isUpcoming": true,
+      "expectedOttDate": "In Theatres • OTT Soon",
+      "ottReleaseNote": "In Theatres • OTT Soon",
+      "cast": [
+        {
+          "id": 82732,
+          "name": "Mohanlal",
+          "character": "SI T.S. Lovelajan",
+          "profilePath": "https://image.tmdb.org/t/p/w185/wvoBULQimwguAGPOHZ8TDoy7jBJ.jpg"
+        },
+        {
+          "id": 237624,
+          "name": "Meera Jasmine",
+          "character": "Naicy 'Naicamma'",
+          "profilePath": "https://image.tmdb.org/t/p/w185/8qCDXQY8GuYcy1bEjlUgl8lcap4.jpg"
+        },
+        {
+          "id": 587719,
+          "name": "Manoj K Jayan",
+          "character": "CI Issac Pothan",
+          "profilePath": "https://image.tmdb.org/t/p/w185/fMab8GC6imzyIzdNncaFRuYGxKj.jpg"
+        },
+        {
+          "id": 111669,
+          "name": "Jagadish",
+          "character": "Majeed M.",
+          "profilePath": "https://image.tmdb.org/t/p/w185/ml3XX5bWPIdHUPvqhW2MYYZ8H7Y.jpg"
+        },
+        {
+          "id": 1037954,
+          "name": "Lalu Alex",
+          "character": "DYSP Bakkar Fakrudeen",
+          "profilePath": "https://image.tmdb.org/t/p/w185/vK4aDoB3W68Ln730mNY9TuYcaTP.jpg"
+        },
+        {
+          "id": 82733,
+          "name": "Mukesh",
+          "character": "Vijayan Panikker",
+          "profilePath": "https://image.tmdb.org/t/p/w185/pr71Cnvv2ouNKGDRmfPoMnSgWlh.jpg"
+        },
+        {
+          "id": 1292383,
+          "name": "Manju Pillai",
+          "character": "Geetha Vijayan Panikkar",
+          "profilePath": "https://image.tmdb.org/t/p/w185/8f6ieQcvTM1Mi28SWG2HnXz2a4q.jpg"
+        },
+        {
+          "id": 2932717,
+          "name": "Prarthana Sandeep",
+          "character": "Rachel Mary 'Thankamma'",
+          "profilePath": "https://image.tmdb.org/t/p/w185/lASCcxy029Wl28B8hWrB4FdbKPO.jpg"
+        },
+        {
+          "id": 2071307,
+          "name": "Bhama Arun",
+          "character": "Gargi Panikker",
+          "profilePath": "https://image.tmdb.org/t/p/w185/tFtpSXaRTddnRDAnQonDjVOIeDX.jpg"
+        },
+        {
+          "id": 1310402,
+          "name": "Irshad",
+          "character": "Venu P S",
+          "profilePath": "https://image.tmdb.org/t/p/w185/fQNMwd91fjYETkiWe8QDD8wNdV.jpg"
+        }
+      ],
+      "platforms": [],
+      "trailerUrl": null
+    },
+    {
       "id": 1654912,
       "title": "Mayan: Chapter 1",
       "originalTitle": "മായൻ: Chapter 1",
@@ -17780,7 +17780,7 @@
       "voteCount": 3,
       "overview": "Jeson, a struggling police officer investigates a mysterious case and must confront reverse worshippers who travel through society's dark paths.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/fuJCtKp5eoNNJR00mzrxKXVAOFZ.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w1280/vY2ACX9nu66Mfon6JHRM39OEb1u.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w1280/yPne5kf6UcYV5Iko7VSmN8UEBK4.jpg",
       "ambientColor": "#10b981",
       "isUpcoming": true,
       "expectedOttDate": "In Theatres • OTT Soon",
@@ -18634,8 +18634,8 @@
       ],
       "language": "te",
       "languageLabel": "Telugu",
-      "rating": 0,
-      "voteCount": 0,
+      "rating": 3.5,
+      "voteCount": 2,
       "overview": "A fearless young police officer faces institutional corruption and political unrest in her pursuit of a serial killer with links to her own tragic past.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/rJa7VbffwJcGatv7bFISTlma5FQ.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/9izlbZYeFAciUgUFRY1hrXPEDc2.jpg",
@@ -19477,8 +19477,8 @@
       ],
       "language": "en",
       "languageLabel": "English",
-      "rating": 6.9,
-      "voteCount": 26,
+      "rating": 6.6,
+      "voteCount": 29,
       "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
@@ -19565,7 +19565,7 @@
       "language": "en",
       "languageLabel": "English",
       "rating": 7.4,
-      "voteCount": 50,
+      "voteCount": 52,
       "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show's domineering director.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
@@ -19909,7 +19909,7 @@
       "rating": 0,
       "voteCount": 0,
       "overview": "No synopsis available.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/z5pNwPyvqMu2mKhozC3lj4WzQeG.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/bd0IVdcsnekhO1HIIpM6MSrH67l.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w1280/uVpuOVANopnMGP76nktbOdIdijy.jpg",
       "ambientColor": "#10b981",
       "isUpcoming": true,
